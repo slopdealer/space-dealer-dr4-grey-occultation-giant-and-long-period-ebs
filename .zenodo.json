@@ -1,0 +1,28 @@
+{
+  "title": "Space Dealer Study AS-049: A Four-Year Grey Occultation of the Kepler-Field Giant KIC 8633785, a Two-Year Dimming of the Red Giant KIC 9962694, 105 Long-Period Eclipsing Binaries, New Magnetic Chemically Peculiar Stars, and a Prior-Art Audit of 3,013 Candidates from Combined Gaia DR4, ZTF and NEOWISE Light Curves",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "description": "Space Dealer Study AS-049. Eleven-year light curves built by joining Gaia DR4 epoch photometry (2014-2020), ZTF (2018-2025) and NEOWISE (2014-2024). (1) KIC 8633785 (Gaia DR4 2079858258356163200), a K giant at about 5 kpc, underwent a single 0.22 mag occultation lasting about four years (late 2017 to 2022) that is nearly grey from the optical to 3.4 microns (BP/RP depth ratio 1.33, ZTF g/r 1.22, NEOWISE W1 deficit 0.10 mag, A_W1/A_G 0.45-0.50 against about 0.05 for interstellar dust), consistent with a disk eclipse by an unseen companion; it has no entry in the variable-star catalogues checked. (2) The red giant KIC 9962694 dimmed by 0.07-0.10 mag for about two years (2019-2021). (3) 105 long-period eclipsing binaries in the Kepler field, 11 confirmed by TESS at predicted eclipse times, and a detached K-dwarf pair with twin 0.85 mag eclipses at P = 165.85 d. (4) 19 corrected eclipsing-binary periods. (5) Magnetic chemically peculiar stars from anti-phase g/r modulation: two new ones confirmed by TESS (P = 2.0305 d and 1.5936 d) and 16 candidates. (6) Nine dimming and dipping events, including an aperiodic blue-deeper dipper confirmed by a Gaia transit inside a ZTF dip. (7) A prior-art audit of all 3,013 stars in the findings database against public variable-star catalogues, Gaia DR3 variability and orbit tables, TESS Objects of Interest, the ZTF alert stream and Zenodo.",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+    }
+  ],
+  "keywords": [
+    "Gaia DR4",
+    "ZTF",
+    "NEOWISE",
+    "occultation",
+    "disk eclipse",
+    "red giants",
+    "eclipsing binaries",
+    "chemically peculiar stars",
+    "alpha2 CVn variables",
+    "dipper stars",
+    "Kepler field",
+    "catalogue audit"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

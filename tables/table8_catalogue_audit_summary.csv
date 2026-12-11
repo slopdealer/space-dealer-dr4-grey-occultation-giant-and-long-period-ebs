@@ -1,0 +1,14 @@
+route,absent,failed,hit,listed_unvetted_ml_targets,miss,near
+ztf_alert_stream,0,0,1193,0,1682,139
+gaia_dr3_vari_nss,57,0,454,0,2502,0
+space_dealer_release,0,0,23,0,2990,0
+simbad,0,3013,0,0,0,0
+tess_toi,0,0,0,0,3011,0
+vsx_aavso_direct_api,0,41,7,0,151,1
+asassn_v,0,0,35,0,2240,0
+ztf_chen2020,0,0,22,0,2253,0
+kepler_eb_kirk2016,0,0,13,0,2262,0
+multiple_star_cat,0,0,2,0,2273,0
+tess_eb_kostov2025,0,0,2,43,2230,0
+vsx,0,0,309,0,1966,0
+zenodo,0,0,0,0,3013,0

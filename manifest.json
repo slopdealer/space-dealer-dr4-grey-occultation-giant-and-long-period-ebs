@@ -1,0 +1,117 @@
+{
+  "study_id": "AS-049",
+  "title": "A Four-Year Grey Occultation of the Kepler-Field Giant KIC 8633785, a Two-Year Dimming of the Red Giant KIC 9962694, 105 Long-Period Eclipsing Binaries, New Magnetic Chemically Peculiar Stars, and a Prior-Art Audit of 3,013 Candidates from Combined Gaia DR4, ZTF and NEOWISE Light Curves",
+  "author": "Sean Russell",
+  "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia",
+  "published": "2026-12-11",
+  "version": "1.0.0",
+  "repository": "https://github.com/slopdealer/space-dealer-dr4-grey-occultation-giant-and-long-period-ebs",
+  "paper_url": "https://slopdealer.com/research/papers/as-049/",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2306,
+      "sha256": "5217195895694730ec4e16190de31d869c85a7bcc34b9d619c9a45cba5fc9604"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 821,
+      "sha256": "25c0871d7bf1e50e619689d4fa5202847fc61b81d44ff5c4b27c78c552c0fcda"
+    },
+    {
+      "path": "figures/fig1_kic8633785_decade.png",
+      "bytes": 622701,
+      "sha256": "c99a51765ab618212292916edc7216b34bf8fa14219fabd009298e619162aa6d"
+    },
+    {
+      "path": "figures/fig2_kic9962694_decade.png",
+      "bytes": 458071,
+      "sha256": "f5bf350c2f804e5c7fe08d69b2effd282424a4cb6271595f6dff66aa2b75663f"
+    },
+    {
+      "path": "figures/fig3_long_period_ebs_tess_confirmed.png",
+      "bytes": 1094370,
+      "sha256": "7c8f450b34321b7e654d4c6354a9a92d7009977827ddf8cb9fe099cf6c6d4598"
+    },
+    {
+      "path": "figures/fig4_acv_antiphase.png",
+      "bytes": 1616342,
+      "sha256": "2af7c923f6c3b5fc91c27eedae9b67367d41cf18a706febdac7868ea381f8f2a"
+    },
+    {
+      "path": "figures/fig5_dipper_and_recovery_dip.png",
+      "bytes": 914797,
+      "sha256": "aa30523baeff7a0a996a24b9bfc8086f9405e973411166359268dcb4943a4daa"
+    },
+    {
+      "path": "figures/fig6_lmc_b_star_step.png",
+      "bytes": 142275,
+      "sha256": "d70c523782a1cf8ca453dfb66cded7b174766c75c2df3b0ac69ba1296ee65794"
+    },
+    {
+      "path": "figures/fig7_k_dwarf_eb_165d.png",
+      "bytes": 883048,
+      "sha256": "9a81e37516b0fd23d9716269363d4348d0bce1ede14b668d16bfb3200fd73119"
+    },
+    {
+      "path": "figures/fig8_period_corrections.png",
+      "bytes": 199660,
+      "sha256": "2f7922cd30237e760077a4adc29d72e21ef7bde92da3c48240aa1af8f7371c2c"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1137,
+      "sha256": "9c338479c4bfb7c9fe5cdd569fc7e3818925b00e4d4d066cb7931078d49778ae"
+    },
+    {
+      "path": "README.md",
+      "bytes": 26234,
+      "sha256": "28304bfdcab785c4512d75b8a3cc6928c94bcf09a71595220fe6f759779db95e"
+    },
+    {
+      "path": "tables/table1_multiyear_dimming_giants.csv",
+      "bytes": 1131,
+      "sha256": "583d51b07d4d7e49a5a95df35572089745836465086f103e3a3c9f3d1de7656e"
+    },
+    {
+      "path": "tables/table2_long_period_eclipsing_binaries.csv",
+      "bytes": 11296,
+      "sha256": "0f7e2cc8f08722657958fa780150f7b52ec39fa98e639e92f630ceebcada6010"
+    },
+    {
+      "path": "tables/table3_corrected_eclipsing_binary_periods.csv",
+      "bytes": 2798,
+      "sha256": "735d5c71462125fd9abe83168d2b759c82a23005731957c6d2ca2dc50653490e"
+    },
+    {
+      "path": "tables/table4_chemically_peculiar_and_colour_variables.csv",
+      "bytes": 6134,
+      "sha256": "e16d13c00a7d85bc9e288a773a22850cce25061933a4b3bfe377b7b352003224"
+    },
+    {
+      "path": "tables/table5_periodic_below_main_sequence.csv",
+      "bytes": 4014,
+      "sha256": "5be5a03e93069404f0973e7b8fcb8f9f501d366718463c760502faff364d167b"
+    },
+    {
+      "path": "tables/table6_dimming_and_dipping_events.csv",
+      "bytes": 2426,
+      "sha256": "ae5d96c47a547c0c4dd680ac96eeae8244cf9bf0f77b25a767a7476d3c8fbf84"
+    },
+    {
+      "path": "tables/table7_prior_art_per_star.csv",
+      "bytes": 30541,
+      "sha256": "2225007d405985221fbb571b1546fa74925f4f2a1115c91c1be0c72ad6497a0d"
+    },
+    {
+      "path": "tables/table8_catalogue_audit_summary.csv",
+      "bytes": 467,
+      "sha256": "35d5ce920f10d268e88140e81420b6df4aaa792eda7e14bdc36264271a76c050"
+    },
+    {
+      "path": "verify_as049.py",
+      "bytes": 7753,
+      "sha256": "a22d4c1f1712897611d4f0ba41f97d67fdee29efe043dc1e082a731810b99a63"
+    }
+  ]
+}

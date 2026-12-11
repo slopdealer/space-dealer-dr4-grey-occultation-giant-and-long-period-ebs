@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this study, data tables, or verification script, please cite it as below."
+title: "Space Dealer Study AS-049: A Four-Year Grey Occultation of the Kepler-Field Giant KIC 8633785, a Two-Year Dimming of the Red Giant KIC 9962694, 105 Long-Period Eclipsing Binaries, New Magnetic Chemically Peculiar Stars, and a Prior-Art Audit of 3,013 Candidates from Combined Gaia DR4, ZTF and NEOWISE Light Curves"
+authors:
+  - family-names: "Russell"
+    given-names: "Sean"
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: "2026-12-11"
+version: "1.0.0"
+license: "MIT"
+url: "https://slopdealer.com/research/papers/as-049/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-grey-occultation-giant-and-long-period-ebs"
