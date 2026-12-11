@@ -9,6 +9,11 @@
   "paper_url": "https://slopdealer.com/research/papers/as-049/",
   "files": [
     {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
       "path": ".zenodo.json",
       "bytes": 2306,
       "sha256": "5217195895694730ec4e16190de31d869c85a7bcc34b9d619c9a45cba5fc9604"
