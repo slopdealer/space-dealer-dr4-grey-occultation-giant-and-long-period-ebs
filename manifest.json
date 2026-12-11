@@ -15,8 +15,8 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 2306,
-      "sha256": "5217195895694730ec4e16190de31d869c85a7bcc34b9d619c9a45cba5fc9604"
+      "bytes": 2265,
+      "sha256": "02bc704a0198c641577a8acb6e86daa754d1db089c255e3bb3d0c0030dee8ecc"
     },
     {
       "path": "CITATION.cff",
@@ -70,8 +70,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 27594,
-      "sha256": "6f9ad18dda8e663a4c8d2bbd7ed73f6d2508f9c8bc859e088edcd6ddde8966c9"
+      "bytes": 28116,
+      "sha256": "f05622ab36e8fa4861271afb61f76d68a35e87b682b59948dfa09d790233e369"
     },
     {
       "path": "tables/table1_multiyear_dimming_giants.csv",
@@ -110,13 +110,13 @@
     },
     {
       "path": "tables/table8_catalogue_audit_summary.csv",
-      "bytes": 456,
-      "sha256": "06bfdedd9e7f99195083d78a344cc419e05e9e4b6611549350bf64f067f2f505"
+      "bytes": 761,
+      "sha256": "cad389e104d753d767d1219e97f859e698bc2c03516ff904b16127d2d11433ab"
     },
     {
       "path": "verify_as049.py",
-      "bytes": 10193,
-      "sha256": "4ac6a29502092b5759393e49f1ffc8c2524b8b7b53e5adf71be80efe3243655a"
+      "bytes": 11105,
+      "sha256": "d8ef4949e6f41a45d230a686a70a1a611d189e14b08a48eb34c9667e460596b8"
     }
   ]
 }

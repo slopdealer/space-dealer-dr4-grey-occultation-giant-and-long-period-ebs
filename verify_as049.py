@@ -102,6 +102,21 @@ def main() -> int:
     bad = [f["path"] for f in man["files"] if hashlib.sha256((HERE / f["path"]).read_bytes()).hexdigest() != f["sha256"]]
     report("PASS" if not bad else "FAIL", "manifest checksums", f"{len(man['files'])} files, {len(bad)} mismatched {bad[:3]}")
 
+    # A route with incomplete historical coverage must account for missing outcomes.
+    counts = load("table8_catalogue_audit_summary")
+    outcomes = ("absent", "failed", "hit", "listed_unvetted_ml_targets", "miss", "near", "no_record")
+    cohort_sizes = {"original": 3013, "variable_catalogues": 2275, "direct_vsx": 200}
+    inconsistent = []
+    for row in counts:
+        values = [int(row[field]) for field in outcomes]
+        targets = int(row["target_count"])
+        if targets != cohort_sizes.get(row["cohort"]) or min(values) < 0 or sum(values) != targets:
+            inconsistent.append(row["route"])
+    unique_routes = {row["route"] for row in counts}
+    report("PASS" if len(unique_routes) == len(counts) == 13 and not inconsistent else "FAIL",
+           "catalogue outcomes sum to each route's distinct target count",
+           f"{len(unique_routes)} routes, inconsistent {inconsistent}")
+
     # 2. positions and magnitudes in Gaia DR4
     rows = {}
     for t in TABLES:
