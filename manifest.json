@@ -70,48 +70,48 @@
     },
     {
       "path": "README.md",
-      "bytes": 26234,
-      "sha256": "28304bfdcab785c4512d75b8a3cc6928c94bcf09a71595220fe6f759779db95e"
+      "bytes": 26022,
+      "sha256": "c2db1c586545ec35309e50c1d9c976c45d783760e5e3b8af3c34ab28bf139f51"
     },
     {
       "path": "tables/table1_multiyear_dimming_giants.csv",
-      "bytes": 1131,
-      "sha256": "583d51b07d4d7e49a5a95df35572089745836465086f103e3a3c9f3d1de7656e"
+      "bytes": 1128,
+      "sha256": "5e9bcd29b7be405ae509a26afa618708dedb3c998deec912bd107ea5c017a405"
     },
     {
       "path": "tables/table2_long_period_eclipsing_binaries.csv",
-      "bytes": 11296,
-      "sha256": "0f7e2cc8f08722657958fa780150f7b52ec39fa98e639e92f630ceebcada6010"
+      "bytes": 11190,
+      "sha256": "d0d62bf957a25a542c06300bd7e852aed33dcdbbb4e9a75e6fa175919b93c448"
     },
     {
       "path": "tables/table3_corrected_eclipsing_binary_periods.csv",
-      "bytes": 2798,
-      "sha256": "735d5c71462125fd9abe83168d2b759c82a23005731957c6d2ca2dc50653490e"
+      "bytes": 2778,
+      "sha256": "fa7351680279834d305b0c002ee6b3808f8c5c7120de5b14cdd4956eacdf4ac1"
     },
     {
       "path": "tables/table4_chemically_peculiar_and_colour_variables.csv",
-      "bytes": 6134,
-      "sha256": "e16d13c00a7d85bc9e288a773a22850cce25061933a4b3bfe377b7b352003224"
+      "bytes": 6111,
+      "sha256": "09f97e6bf57fdc8a18daf3ba4858f7aae904a5c9cfdbd9c75c9776a418f99d4a"
     },
     {
       "path": "tables/table5_periodic_below_main_sequence.csv",
-      "bytes": 4014,
-      "sha256": "5be5a03e93069404f0973e7b8fcb8f9f501d366718463c760502faff364d167b"
+      "bytes": 3991,
+      "sha256": "e691b31c5f97d86e953cc8edc0b278a41d87badacf1db3e63cb21ccca1f4bd6a"
     },
     {
       "path": "tables/table6_dimming_and_dipping_events.csv",
-      "bytes": 2426,
-      "sha256": "ae5d96c47a547c0c4dd680ac96eeae8244cf9bf0f77b25a767a7476d3c8fbf84"
+      "bytes": 2416,
+      "sha256": "8be97d4f3ae9a5eb815a32330e9ae74dcaf0096002145cb242663d48d2f0ded8"
     },
     {
       "path": "tables/table7_prior_art_per_star.csv",
-      "bytes": 30541,
-      "sha256": "2225007d405985221fbb571b1546fa74925f4f2a1115c91c1be0c72ad6497a0d"
+      "bytes": 30361,
+      "sha256": "c1b1d8261bc6249b92652234e3d302b273ab30fe688b8f25a094700f3e55d9be"
     },
     {
       "path": "tables/table8_catalogue_audit_summary.csv",
-      "bytes": 467,
-      "sha256": "35d5ce920f10d268e88140e81420b6df4aaa792eda7e14bdc36264271a76c050"
+      "bytes": 453,
+      "sha256": "9eee21d105f3dfe649529dfcadff58fb4a99d1a771c8b1a13ef1c477adf49d0d"
     },
     {
       "path": "verify_as049.py",
