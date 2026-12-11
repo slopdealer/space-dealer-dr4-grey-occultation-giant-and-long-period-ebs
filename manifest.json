@@ -15,8 +15,8 @@
     },
     {
       "path": ".zenodo.json",
-      "bytes": 2265,
-      "sha256": "02bc704a0198c641577a8acb6e86daa754d1db089c255e3bb3d0c0030dee8ecc"
+      "bytes": 1663,
+      "sha256": "6e7e1c51d5bc672356205c7957d0d7bc69c3a56c2cda401a2e6b135dec9e2dcc"
     },
     {
       "path": "CITATION.cff",
