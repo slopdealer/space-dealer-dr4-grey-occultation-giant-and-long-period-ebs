@@ -10,6 +10,8 @@ Standalone verification script for Space Dealer Study AS-049 (Python standard li
      absent from gaiadr3.vari_summary.
   5. Internal consistency of the corrected-period table (ratio column) and of the eclipsing-binary periods.
   6. AAVSO VSX (through VizieR) has no entry within 5 arcsec of the flagship dimming giant KIC 8633785.
+  7. SIMBAD has no object within 5 arcsec of either dimming giant, and lists the table 6 object 2052032092963594240
+     as a quasar, as the table now says (a Sirius lookup confirms the service answers).
 
 A check that cannot reach its service is reported as SKIP, never as PASS. Exit code 1 if any check FAILs.
 Usage: python verify_as049.py
@@ -31,6 +33,7 @@ ESA_TAP = "https://gea.esac.esa.int/tap-server/tap/sync"
 VIZIER = ["https://vizier.cds.unistra.fr/viz-bin/asu-tsv", "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv",
           "https://vizier.idia.ac.za/viz-bin/asu-tsv"]
 UA = {"User-Agent": "VerifyAS049/1.0"}
+SIMBAD = ["https://simbad.cfa.harvard.edu/simbad/sim-tap/sync", "https://simbad.cds.unistra.fr/simbad/sim-tap/sync"]
 TABLES = ["table1_multiyear_dimming_giants", "table2_long_period_eclipsing_binaries", "table3_corrected_eclipsing_binary_periods",
           "table4_chemically_peculiar_and_colour_variables", "table5_periodic_below_main_sequence", "table6_dimming_and_dipping_events"]
 
@@ -65,6 +68,22 @@ def vizier_rows(source: str, ra: float, dec: float, radius: float):
             lines = [ln for ln in txt.splitlines() if ln.strip() and not ln.startswith("#")]
             dash = next((i for i, ln in enumerate(lines) if set(ln.replace("\t", "").strip()) <= {"-"} and "-" in ln), None)
             return [] if dash is None else lines[dash + 1:]
+        except Exception:  # noqa: BLE001
+            continue
+    return None
+
+
+def simbad_cone(ra: float, dec: float, radius_arcsec: float):
+    """SIMBAD objects within the radius as (main_id, otype), or None if no mirror answers (Sirius must come back)."""
+    adql = ("SELECT main_id, otype FROM basic WHERE 1=CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', {ra}, {dec}, {r})) "
+            "OR main_id = '* alf CMa'").format(ra=ra, dec=dec, r=radius_arcsec / 3600.0)
+    data = urllib.parse.urlencode({"REQUEST": "doQuery", "LANG": "ADQL", "FORMAT": "csv", "QUERY": adql}).encode()
+    for host in SIMBAD:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(host, data=data, headers=UA), timeout=60) as r:
+                rows = list(csv.DictReader(r.read().decode("utf-8").splitlines()))
+            if any(row.get("main_id", "").strip() == "* alf CMa" for row in rows):
+                return [(row["main_id"], row["otype"]) for row in rows if row.get("main_id", "").strip() != "* alf CMa"]
         except Exception:  # noqa: BLE001
             continue
     return None
@@ -149,6 +168,23 @@ def main() -> int:
             report("SKIP", f"{label} absent from AAVSO VSX", "no VizieR mirror answered")
         else:
             report("PASS" if not v else "FAIL", f"{label} absent from AAVSO VSX (5 arcsec)", f"{len(v)} rows")
+
+    # 7. SIMBAD around the two dimming giants, and the quasar in table 6
+    for label, ra, dec in (("KIC 8633785", 295.140724, 44.722616), ("KIC 9962694", None, None)):
+        if ra is None:
+            row = next(r for r in load(TABLES[0]) if r["source_id"] == "2080526417828081792"); ra, dec = float(row["ra_deg"]), float(row["dec_deg"])
+        got = simbad_cone(ra, dec, 5)
+        if got is None:
+            report("SKIP", f"{label} absent from SIMBAD", "no SIMBAD mirror answered")
+        else:
+            report("PASS" if not got else "FAIL", f"{label} absent from SIMBAD (5 arcsec)", f"{len(got)} objects {got[:2]}")
+    q = next(r for r in load(TABLES[5]) if r["source_id"] == "2052032092963594240")
+    got = simbad_cone(float(q["ra_deg"]), float(q["dec_deg"]), 2)
+    if got is None:
+        report("SKIP", "table 6 quasar in SIMBAD", "no SIMBAD mirror answered")
+    else:
+        isq = any(o.strip() == "QSO" for _, o in got) and "quasar" in q["kind"]
+        report("PASS" if isq else "FAIL", "2052032092963594240 is a SIMBAD quasar and table 6 says so", f"SIMBAD {got[:2]}")
 
     print(f"\n{n['PASS']} passed, {n['FAIL']} failed, {n['SKIP']} skipped (service unavailable)")
     return 1 if n["FAIL"] else 0

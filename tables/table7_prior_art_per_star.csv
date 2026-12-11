@@ -1,180 +1,180 @@
 source_id,space_dealer_release,vsx,asassn_v,ztf_chen2020,multiple_star_cat,kepler_eb_kirk2016,tess_eb_kostov2025,gaia_dr3_vari_nss,tess_toi,ztf_alert_stream,zenodo,simbad,prior_variable_catalogue_entries
-1439410602233858048,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-1440742587555790976,none,none,none,none,none,none,none,none,none,ZTF20abytfcv alerts=4 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2052032092963594240,none,none,none,none,none,none,none,none,none,ZTF18abgygbn alerts=375 lc_classifier: Blazar 0.42,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2052977810391662592,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2078340623073044608,none,none,none,none,none,none,none,none,none,ZTF18abtjyjq alerts=9 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2078367526747708800,none,none,none,none,none,none,none,none,none,ZTF18absbpjj alerts=14 lc_classifier: Periodic-Other 0.22,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2078377143171793792,none,none,none,none,none,none,none,none,none,ZTF18absrrea alerts=1 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2078386420301807360,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2078897525714137216,none,none,none,none,none,none,none,none,none,ZTF18abjqbrb alerts=16 lc_classifier: Periodic-Other 0.62,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2078924738622130560,none,none,none,none,none,none,none,none,none,ZTF18abjfpdh alerts=2 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2078935110968451328,none,none,none,none,none,none,none,none,none,ZTF18aavpbkh alerts=28 lc_classifier: Periodic-Other 0.37,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2078967065521080960,none,none,none,none,none,none,none,none,none,ZTF18aavvzoa alerts=10 lc_classifier: Periodic-Other 0.39,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079277406979982976,none,none,none,none,none,none,none,none,none,ZTF18abcpzav alerts=8 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079278953168020864,none,none,none,none,none,none,none,none,none,ZTF18aawrngo alerts=11 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079287302584962816,none,none,none,none,none,none,none,none,none,ZTF18abkhwsm alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079376736684103424,none,none,none,none,none,none,none,none,none,ZTF18abjozgj alerts=13 lc_classifier: QSO 0.23,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079499405251213056,none,Gaia DR3 2079499405251213056 E P=4.012410000000,none,none,none,none,none,"class ECL (0.47); vari: classification_result,eclipsing_binary",none,ZTF18abkbhuz alerts=25 lc_classifier: Periodic-Other 0.34,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,gaia_dr3"
-2079500848360236928,none,none,none,none,none,none,none,none,none,ZTF18aayhlwc alerts=22 lc_classifier: Periodic-Other 0.32,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079501363756328064,none,none,none,none,none,none,none,none,none,ZTF18abcqsqz alerts=23 lc_classifier: Periodic-Other 0.36,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079523147830901888,none,none,none,none,none,none,none,none,none,ZTF18aayppdk alerts=36 lc_classifier: Periodic-Other 0.40,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079586747704754944,none,none,none,none,none,none,"TIC 272271604 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18abjqhrv alerts=28 lc_classifier: Periodic-Other 0.48,none,not checked (SIMBAD unavailable 11 Dec 2026),tess_unvetted_target_list
-2079593688371771776,none,none,none,none,none,none,none,none,none,ZTF18aawlssd alerts=8 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079594890962550400,none,none,none,none,none,none,none,none,none,ZTF18abjqilx alerts=11 lc_classifier: Periodic-Other 0.28,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079611555435335936,none,none,none,none,none,none,none,none,none,ZTF19accntbz alerts=11 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079654397729917056,none,none,none,none,none,none,none,none,none,ZTF18adqhbbg alerts=2 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079673810982441216,none,none,none,none,none,none,none,none,none,ZTF18abacftg alerts=13 lc_classifier: YSO 0.22,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079678316407046528,none,none,none,none,none,none,"TIC 272490031 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18abcgtff alerts=51 lc_classifier: Periodic-Other 0.51,none,not checked (SIMBAD unavailable 11 Dec 2026),tess_unvetted_target_list
-2079689998718313600,none,none,none,none,none,none,none,none,none,ZTF18aavyfay alerts=28 lc_classifier: Periodic-Other 0.39,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079711606697469312,none,none,none,none,none,none,none,none,none,ZTF18abcnxqc alerts=2 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079727038517780352,none,none,none,none,none,none,none,none,none,ZTF18abkhkpu alerts=11 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079731127325733504,none,none,none,none,none,none,none,none,none,ZTF19adibdps alerts=1 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079747272100717824,none,none,none,none,none,none,none,none,none,ZTF18abczywx alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079753804752679936,none,none,none,none,none,none,none,none,none,ZTF18aawlstm alerts=13 lc_classifier: Periodic-Other 0.65,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079754212770541568,none,none,none,none,none,none,none,none,none,ZTF19abduvil alerts=20 lc_classifier: E 0.29,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079794108726963328,none,none,none,none,none,none,none,none,none,ZTF18abcccnv alerts=17 lc_classifier: E 0.26,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079808711615508224,none,none,none,none,none,none,none,none,none,ZTF18abaabbd alerts=23 lc_classifier: Periodic-Other 0.41,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079829018218246912,none,none,none,none,none,none,none,none,none,ZTF18aapzcqe alerts=41 lc_classifier: Periodic-Other 0.45,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079830770557974400,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079858258356163200,none,none,none,none,none,none,none,none,none,ZTF18aapzcqx alerts=630 lc_classifier: Periodic-Other 0.51,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079920032863813376,none,none,none,none,none,none,none,none,none,ZTF18aaytkdf alerts=3 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079941095384275072,none,none,none,none,none,none,none,none,none,ZTF19aazopjo alerts=9 lc_classifier: YSO 0.25,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079961058394777088,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079994627858135808,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2079996418863970432,none,none,none,none,none,none,none,none,none,ZTF18abkimvz alerts=2 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2080023902352624000,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2080129494131944320,none,Gaia DR3 2080129494131944320 DSCT|GDOR|SXPHE P=,none,none,none,none,none,class DSCT|GDOR|SXPHE (0.77); vari: classification_result,none,ZTF19abeqnzg alerts=4 ,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,gaia_dr3"
-2080212021919833472,none,none,none,none,none,none,none,none,none,ZTF18aaxuzhw alerts=6 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2080256071107217792,none,none,none,none,none,none,none,none,none,ZTF18aazrfxz alerts=10 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2080279096432270976,none,ZTF J195054.91+462227.9 VAR P=0.109898800000,none,ZTFJ195054.91+462227.9 RSCVN P=0.1098988,none,none,none,"class ECL (0.91); vari: classification_result,eclipsing_binary",none,ZTF18aavlzlp alerts=85 lc_classifier: CV/Nova 0.23,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,ztf_chen2020,gaia_dr3"
-2080345513807439488,none,KID 09963461 EA P=10.581772000000,none,none,none,KIC 09963461 P=10.5815718,none,none,none,ZTF18aawbxcj alerts=9 ,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,kepler_eb_kirk2016"
-2080429145409879424,none,none,none,none,none,none,"TIC 272277549 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18aayhsif alerts=8 ,none,not checked (SIMBAD unavailable 11 Dec 2026),tess_unvetted_target_list
-2080456873717966080,none,none,none,none,none,none,none,none,none,ZTF18aaxkree alerts=15 lc_classifier: Periodic-Other 0.36,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2080487316446547328,none,none,none,none,none,none,none,none,none,ZTF18aawiewx alerts=25 lc_classifier: Periodic-Other 0.43,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2080522840114413952,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2080526417828081792,none,none,none,none,none,none,none,none,none,ZTF18achfylc alerts=63 lc_classifier: Periodic-Other 0.70,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2080536863188553216,none,none,none,none,none,none,none,none,none,ZTF18adlkkvg alerts=3 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2080543833915229824,none,none,none,none,none,none,none,none,none,ZTF18abdlwqv alerts=3 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2080554249216594944,none,ZTF J194356.38+470830.9 ACV P=5.374076000000,none,ZTFJ194356.38+470830.9 RSCVN P=5.3740760,none,none,none,none,none,ZTF18abaczlw alerts=4 ,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,ztf_chen2020"
-2080559295795073920,none,none,none,none,none,none,none,none,none,ZTF18adlklxa alerts=4 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2080578507192146560,none,none,none,none,none,none,none,none,none,ZTF18abaxozx alerts=8 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2086689764618394880,not checked,none,none,none,none,none,TESS EB TIC=351189536 Per=5.335506,not checked,not checked,ZTF18aavpvcf alerts=32 lc_classifier: Periodic-Other 0.27,not checked,not checked (SIMBAD unavailable 11 Dec 2026),tess_eb_kostov2025
-2103139248840561920,none,Gaia DR3 2103139248840561920 DSCT|GDOR|SXPHE P=,none,none,none,none,"TIC 158657732 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",class DSCT|GDOR|SXPHE (0.83); vari: classification_result,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,tess_unvetted_target_list,gaia_dr3"
-2106002342758775424,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2125892400728433536,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126170409673869955,none,none,none,none,none,none,none,not in DR3,none,ZTF20acdmtts alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126249986826096000,none,none,none,none,none,none,none,none,none,ZTF18abfrwpb alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126303583718884736,none,none,none,none,none,none,none,none,none,ZTF19aauqwbv alerts=2 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126403231258217728,none,none,none,none,none,none,none,none,none,ZTF18abtjxos alerts=6 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126418246463987584,none,none,none,none,none,none,none,none,none,ZTF18abflmuo alerts=1 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126421235761105280,none,none,none,none,none,none,none,none,none,ZTF18aapszpa alerts=17 lc_classifier: Periodic-Other 0.63,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126466345799933440,none,none,none,none,none,none,none,none,none,ZTF18abcfuzr alerts=13 lc_classifier: Periodic-Other 0.54,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126512392148050560,none,none,none,none,none,none,none,none,none,ZTF18aaveukd alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126545716795861120,none,none,none,none,none,none,none,none,none,ZTF18abcdama alerts=6 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126613100540607360,none,none,none,none,none,none,none,none,none,ZTF18aawzqqa alerts=9 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126714766706272256,none,none,none,none,none,none,none,none,none,ZTF18abvumhe alerts=1 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126816196655741696,none,none,none,none,none,none,none,none,none,ZTF18adkcjrg alerts=3 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126857501358996224,none,none,none,none,none,none,"TIC 159178992 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18abbhltm alerts=15 lc_classifier: CEP 0.22,none,not checked (SIMBAD unavailable 11 Dec 2026),tess_unvetted_target_list
-2126909934320187520,none,none,none,none,none,none,none,none,none,ZTF18aawigal alerts=28 lc_classifier: E 0.35,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126936833694115840,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2126940892444693760,none,KIC 8490027 CV P=,CV P=,none,none,none,none,"class WD (0.50); vari: classification_result,short_timescale",none,ZTF18aaynnsn alerts=1 ,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,asassn_v,gaia_dr3"
-2126965803253402368,none,none,none,none,none,none,none,none,none,ZTF19abgphwe alerts=9 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127061834424530304,none,none,none,none,none,none,none,none,none,ZTF19aauzozu alerts=8 lc_classifier: Periodic-Other 0.17,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127201407979714560,none,none,none,none,none,none,none,none,none,ZTF18abcqrnf alerts=7 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127208864042958592,none,none,none,none,none,none,none,none,none,ZTF18aaxcylw alerts=135 lc_classifier: Periodic-Other 0.28,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127225318059618304,none,none,none,none,none,none,none,none,none,ZTF18abasmcl alerts=11 lc_classifier: Periodic-Other 0.21,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127266897640371456,none,none,none,none,none,none,none,none,none,ZTF18aapuzua alerts=15 lc_classifier: E 0.23,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127532601499329152,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127536381068840064,none,none,none,none,none,none,none,none,none,ZTF18abaypjk alerts=6 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127566548919332608,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127611388378857216,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127655609361547904,none,none,none,none,none,none,none,none,none,ZTF18aawtiku alerts=10 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127665711125011456,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127695294858564992,none,none,none,none,none,none,none,none,none,ZTF18adkawrg alerts=9 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127741817944557312,none,KIC 9643043 E P=84.806252000000,none,none,none,none,none,none,none,ZTF24abbrcuy alerts=1 ,none,not checked (SIMBAD unavailable 11 Dec 2026),vsx
-2127744360565177088,none,none,none,none,none,none,none,none,none,ZTF18abhfprk alerts=7 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127800878034451968,none,none,none,none,none,none,none,none,none,ZTF18aaxuypz alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127804348368092544,none,none,none,none,none,none,none,none,none,ZTF18adkbidn alerts=4 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127891007928452992,none,none,none,none,none,none,none,none,none,ZTF18aazrdlw alerts=17 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2127979656057842432,none,Gaia DR3 2127979656055495936 E P=65.720000000000,none,none,none,none,none,not in DR3,none,ZTF18aavxxfa alerts=26 lc_classifier: Periodic-Other 0.41,none,not checked (SIMBAD unavailable 11 Dec 2026),vsx
-2128043565169245312,none,none,none,none,none,none,none,none,none,ZTF18aavxyos alerts=8 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128131010703171200,none,none,none,none,none,none,none,none,none,ZTF18adllaft alerts=3 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128194095183015680,none,none,none,none,none,none,none,none,not checked,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128255770912086400,none,none,none,none,none,none,none,none,none,ZTF19abfepmh alerts=7 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128406266566594560,none,none,none,none,none,none,"TIC 240177697 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18abqcpov alerts=8 ,none,not checked (SIMBAD unavailable 11 Dec 2026),tess_unvetted_target_list
-2128437808806256768,none,none,none,none,none,none,none,none,none,ZTF18aaytqjz alerts=7 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128525769736132096,none,none,none,none,none,none,none,none,none,ZTF18aaxlmrj alerts=26 lc_classifier: E 0.38,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128571536908033280,none,none,none,none,none,none,none,none,none,ZTF18aaytlcn alerts=11 lc_classifier: Periodic-Other 0.32,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128604930272150784,none,none,none,none,none,none,none,none,none,ZTF21aasshzo alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128711514183503488,none,ZTF J194039.37+481154.4 RS P=5.216596000000,none,ZTFJ194039.37+481154.4 RSCVN P=5.2165960,none,none,"TIC 27393743 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18abfbsli alerts=2 ,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,ztf_chen2020,tess_unvetted_target_list"
-2128714988815778816,none,none,none,none,none,none,none,none,none,ZTF18abdgtsl alerts=10 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128721031828394240,none,Gaia DR3 2128721031828394240 E P=0.728210000000,none,none,none,none,none,"class ECL (0.92); vari: classification_result,eclipsing_binary",none,ZTF18aapujbq alerts=238 lc_classifier: RRL 0.20,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,gaia_dr3"
-2128732168684751616,none,none,none,none,none,none,"TIC 27237555 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18abacvjq alerts=31 lc_classifier: Periodic-Other 0.16,none,not checked (SIMBAD unavailable 11 Dec 2026),tess_unvetted_target_list
-2128766764643495936,none,none,none,none,none,none,none,none,none,ZTF18abwmoze alerts=2 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128833220674922624,none,none,none,none,none,none,none,none,none,ZTF18aazawak alerts=8 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128916508681482880,none,none,none,none,none,none,none,none,none,ZTF23aagpsut alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128948806834234624,none,none,none,none,none,none,none,none,none,ZTF18aaymyeh alerts=27 lc_classifier: E 0.35,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2128967872191125632,none,none,none,none,none,none,none,none,none,ZTF18abjsmtc alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129036660384950656,none,none,none,none,none,none,none,none,none,ZTF18abhedsx alerts=2 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129106307575631104,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129109988367129728,none,none,none,none,none,none,none,none,none,ZTF18abdckby alerts=3 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129248561192415104,none,none,none,none,none,none,none,none,none,ZTF18aaveteo alerts=66 lc_classifier: Periodic-Other 0.37,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129286185105644288,none,none,none,none,none,none,none,none,none,ZTF18abacfht alerts=7 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129319131795242240,none,none,none,none,none,none,none,none,none,ZTF18aazwhas alerts=11 lc_classifier: Periodic-Other 0.40,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129451180568384640,none,none,none,none,none,none,none,none,none,ZTF18abjhfkv alerts=3 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129499073746441600,none,none,none,none,none,none,none,none,none,ZTF18aapospy alerts=6 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129625826820343680,none,none,none,none,none,none,none,none,none,ZTF18aazmdgu alerts=22 lc_classifier: Periodic-Other 0.57,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129730009845519744,none,none,none,none,none,none,none,none,none,ZTF18abrnnat alerts=4 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129741932674737792,none,none,none,none,none,none,none,none,none,ZTF18abkkdse alerts=30 lc_classifier: E 0.38,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129778555857603200,none,none,none,none,none,none,none,none,none,ZTF18aawbvhz alerts=21 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129781927409995008,none,none,none,none,none,none,none,none,none,ZTF18aawzqzx alerts=1 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129943791837620608,none,none,none,none,none,none,none,none,none,ZTF18abjnsyz alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2129997191167425920,none,none,none,none,none,none,none,none,none,ZTF18abcorel alerts=3 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2130037392063432704,none,Gaia DR3 2130037392063432704 E P=5.984200000000,none,none,none,none,none,"class ECL (0.70); vari: classification_result,eclipsing_binary",none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,gaia_dr3"
-2130053438062921984,none,none,none,none,none,none,none,none,none,ZTF18aapvneb alerts=21 lc_classifier: E 0.38,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2130065768910032896,none,none,none,none,none,none,none,none,none,ZTF18abcxdry alerts=8 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2130150160725635200,none,none,none,none,none,none,"TIC 290033170 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18acirfgd alerts=6 ,none,not checked (SIMBAD unavailable 11 Dec 2026),tess_unvetted_target_list
-2130400123525048192,none,none,none,none,none,none,none,none,none,ZTF18aboixcw alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2130444177007127552,none,none,none,none,none,none,none,none,none,ZTF18abddhyk alerts=40 lc_classifier: Periodic-Other 0.33,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2130817083247724544,none,none,none,none,none,none,none,none,none,ZTF19abkvmee alerts=6 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2132489676654523776,none,none,none,none,none,none,none,none,none,ZTF18abeefrd alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2132558636647089920,none,none,none,none,none,none,"TIC 298964338 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18aaoxmag alerts=28 lc_classifier: E 0.31,none,not checked (SIMBAD unavailable 11 Dec 2026),tess_unvetted_target_list
-2132568467831958144,none,none,none,none,none,none,none,none,none,ZTF25abfdsar alerts=1 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2132834446563546240,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2132876434166890368,none,none,none,none,none,none,none,none,none,ZTF18aaptbsz alerts=82 lc_classifier: Periodic-Other 0.40,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2132989198529961984,none,none,none,none,none,none,none,none,none,ZTF18aaxlmgf alerts=9 lc_classifier: YSO 0.31,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2133088914788148608,none,none,none,none,none,none,none,none,none,ZTF18adkbifv alerts=13 lc_classifier: Periodic-Other 0.60,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2133090456677889536,none,none,none,none,none,none,none,none,none,ZTF19aargsjf alerts=6 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2133107503406615552,none,none,none,none,none,none,none,none,none,ZTF19aawsrqp alerts=3 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2133146158112680704,none,none,none,none,none,none,none,none,none,ZTF18abrxjmo alerts=3 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2133178834222960000,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2133199621864778752,none,none,none,none,none,none,none,none,none,ZTF18aapornm alerts=6 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2133445083539910272,none,none,none,none,none,none,none,none,none,ZTF18abcytfe alerts=16 lc_classifier: Periodic-Other 0.38,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2133769375046176768,none,ZTF J190831.71+511959.8 ACV P=4.488083000000,none,ZTFJ190831.71+511959.8 RSCVN P=4.4880832,none,none,none,none,none,ZTF18abayymk alerts=35 ,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,ztf_chen2020"
-2134803328296344192,none,none,none,none,none,none,none,none,none,ZTF18aavkwjs alerts=29 lc_classifier: E 0.41,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2153119504086844800,none,none,none,none,none,none,none,none,none,ZTF18aatzaaj alerts=6 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2154520213180438912,none,ZTF J184505.25+582139.6 DSCT P=0.061939400000,none,ZTFJ184505.25+582139.6 DSCT P=0.0619394,none,none,none,none,none,ZTF23aajfmhj alerts=1 ,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,ztf_chen2020"
-2156265138134964992,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2157812632030320768,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2159485264094103424,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2188297077246619264,none,none,none,none,none,none,none,none,none,ZTF18abszput alerts=19 lc_classifier: E 0.37,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2194782958901129984,none,none,none,none,none,none,none,none,none,ZTF19aaovhwb alerts=10 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2236311994117232256,none,none,none,none,none,none,none,none,none,ZTF19aaovtjr alerts=6 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2236823507541721216,none,ZTF J201848.68+602543.5 RS P=0.812867800000,none,ZTFJ201848.68+602543.5 RSCVN P=0.8128678,none,none,none,none,none,ZTF18abcjfuy alerts=8 ,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,ztf_chen2020"
-2236891402384792704,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2237729573842065792,none,none,none,none,none,none,none,none,not checked,ZTF18abchkbe alerts=32 lc_classifier: DSCT 0.22,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2238184732998769792,none,none,none,none,none,none,none,none,none,ZTF18acmdwlb alerts=1 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2238606640522778624,none,none,none,none,none,none,none,none,none,ZTF18aarkdsb alerts=8 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2241636791490501888,none,none,none,none,none,none,none,none,none,ZTF18acdxkol alerts=3 ,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2243943635605220736,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2243957035903446528,none,Gaia DR3 2243957035903446528 DSCT|GDOR|SXPHE P=,none,none,none,none,none,class DSCT|GDOR|SXPHE (0.46); vari: classification_result,none,ZTF18abbfufk alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,gaia_dr3"
-2244332312966913024,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-2245383613582597248,none,Gaia DR3 2245383613582597248 DSCT|GDOR|SXPHE P=3.097750000000,none,none,none,none,none,"class DSCT|GDOR|SXPHE (0.29); vari: classification_result,ms_oscillator",none,ZTF18absxntd alerts=5 ,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,gaia_dr3"
-2247697849338525184,none,ZTF J195028.79+651916.5 RS P=8.870726700000,none,ZTFJ195028.79+651916.5 RSCVN P=8.8707267,none,none,none,none,none,ZTF19acednuk alerts=4 ,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,ztf_chen2020"
-2248564127062135168,none,ZTF J194847.57+654724.3 EB P=3.963482800000,none,ZTFJ194847.57+654724.3 EW P=3.9634828,none,none,none,none,none,ZTF18abcpynj alerts=91 lc_classifier: DSCT 0.17,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,ztf_chen2020"
-2256447694151327488,none,SDSS J184037.78+642312.3 ZZA P=0.051457200000,none,none,none,none,none,none,none,ZTF18abtjibm alerts=2 ,none,not checked (SIMBAD unavailable 11 Dec 2026),vsx
-2257859570160548992,none,Gaia DR3 2257859570160548992 RS P=,none,none,none,none,none,class RS (0.07); vari: classification_result,none,ZTF18aawkiqt alerts=176 lc_classifier: Periodic-Other 0.36,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,gaia_dr3"
-4651668491786276736,none,Gaia DR3 4651668491786276736 BE|GCAS|SDOR|WR P=,none,none,none,none,none,class BE|GCAS|SDOR|WR (0.14); vari: classification_result,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),"vsx,gaia_dr3"
-4657390762607132928,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
-4689789625044431616,none,none,none,none,none,none,none,none,none,none,none,not checked (SIMBAD unavailable 11 Dec 2026),none
+1439410602233858048,none,none,none,none,none,none,none,none,none,none,none,"SDSS J173101.49+623316.0 (**, 28 refs)",none
+1440742587555790976,none,none,none,none,none,none,none,none,none,ZTF20abytfcv alerts=4 ,none,none,none
+2052032092963594240,none,none,none,none,none,none,none,none,none,ZTF18abgygbn alerts=375 lc_classifier: Blazar 0.42,none,"PSO J293.6936+37.7769 (QSO, 1 refs)",none
+2052977810391662592,none,none,none,none,none,none,none,none,none,none,none,"Gaia DR3 2052977810391662592 (WD?, 2 refs)",none
+2078340623073044608,none,none,none,none,none,none,none,none,none,ZTF18abtjyjq alerts=9 ,none,none,none
+2078367526747708800,none,none,none,none,none,none,none,none,none,ZTF18absbpjj alerts=14 lc_classifier: Periodic-Other 0.22,none,none,none
+2078377143171793792,none,none,none,none,none,none,none,none,none,ZTF18absrrea alerts=1 ,none,none,none
+2078386420301807360,none,none,none,none,none,none,none,none,none,none,none,none,none
+2078897525714137216,none,none,none,none,none,none,none,none,none,ZTF18abjqbrb alerts=16 lc_classifier: Periodic-Other 0.62,none,none,none
+2078924738622130560,none,none,none,none,none,none,none,none,none,ZTF18abjfpdh alerts=2 ,none,none,none
+2078935110968451328,none,none,none,none,none,none,none,none,none,ZTF18aavpbkh alerts=28 lc_classifier: Periodic-Other 0.37,none,none,none
+2078967065521080960,none,none,none,none,none,none,none,none,none,ZTF18aavvzoa alerts=10 lc_classifier: Periodic-Other 0.39,none,none,none
+2079277406979982976,none,none,none,none,none,none,none,none,none,ZTF18abcpzav alerts=8 ,none,none,none
+2079278953168020864,none,none,none,none,none,none,none,none,none,ZTF18aawrngo alerts=11 ,none,none,none
+2079287302584962816,none,none,none,none,none,none,none,none,none,ZTF18abkhwsm alerts=5 ,none,none,none
+2079376736684103424,none,none,none,none,none,none,none,none,none,ZTF18abjozgj alerts=13 lc_classifier: QSO 0.23,none,none,none
+2079499405251213056,none,Gaia DR3 2079499405251213056 E P=4.012410000000,none,none,none,none,none,"class ECL (0.47); vari: classification_result,eclipsing_binary",none,ZTF18abkbhuz alerts=25 lc_classifier: Periodic-Other 0.34,none,"Gaia DR3 2079499405251213056 (EB*, 1 refs)","vsx,gaia_dr3"
+2079500848360236928,none,none,none,none,none,none,none,none,none,ZTF18aayhlwc alerts=22 lc_classifier: Periodic-Other 0.32,none,none,none
+2079501363756328064,none,none,none,none,none,none,none,none,none,ZTF18abcqsqz alerts=23 lc_classifier: Periodic-Other 0.36,none,none,none
+2079523147830901888,none,none,none,none,none,none,none,none,none,ZTF18aayppdk alerts=36 lc_classifier: Periodic-Other 0.40,none,none,none
+2079586747704754944,none,none,none,none,none,none,"TIC 272271604 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18abjqhrv alerts=28 lc_classifier: Periodic-Other 0.48,none,none,tess_unvetted_target_list
+2079593688371771776,none,none,none,none,none,none,none,none,none,ZTF18aawlssd alerts=8 ,none,none,none
+2079594890962550400,none,none,none,none,none,none,none,none,none,ZTF18abjqilx alerts=11 lc_classifier: Periodic-Other 0.28,none,none,none
+2079611555435335936,none,none,none,none,none,none,none,none,none,ZTF19accntbz alerts=11 ,none,none,none
+2079654397729917056,none,none,none,none,none,none,none,none,none,ZTF18adqhbbg alerts=2 ,none,none,none
+2079673810982441216,none,none,none,none,none,none,none,none,none,ZTF18abacftg alerts=13 lc_classifier: YSO 0.22,none,none,none
+2079678316407046528,none,none,none,none,none,none,"TIC 272490031 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18abcgtff alerts=51 lc_classifier: Periodic-Other 0.51,none,none,tess_unvetted_target_list
+2079689998718313600,none,none,none,none,none,none,none,none,none,ZTF18aavyfay alerts=28 lc_classifier: Periodic-Other 0.39,none,none,none
+2079711606697469312,none,none,none,none,none,none,none,none,none,ZTF18abcnxqc alerts=2 ,none,none,none
+2079727038517780352,none,none,none,none,none,none,none,none,none,ZTF18abkhkpu alerts=11 ,none,none,none
+2079731127325733504,none,none,none,none,none,none,none,none,none,ZTF19adibdps alerts=1 ,none,none,none
+2079747272100717824,none,none,none,none,none,none,none,none,none,ZTF18abczywx alerts=5 ,none,none,none
+2079753804752679936,none,none,none,none,none,none,none,none,none,ZTF18aawlstm alerts=13 lc_classifier: Periodic-Other 0.65,none,none,none
+2079754212770541568,none,none,none,none,none,none,none,none,none,ZTF19abduvil alerts=20 lc_classifier: E 0.29,none,none,none
+2079794108726963328,none,none,none,none,none,none,none,none,none,ZTF18abcccnv alerts=17 lc_classifier: E 0.26,none,none,none
+2079808711615508224,none,none,none,none,none,none,none,none,none,ZTF18abaabbd alerts=23 lc_classifier: Periodic-Other 0.41,none,none,none
+2079829018218246912,none,none,none,none,none,none,none,none,none,ZTF18aapzcqe alerts=41 lc_classifier: Periodic-Other 0.45,none,none,none
+2079830770557974400,none,none,none,none,none,none,none,none,none,none,none,"Gaia DR3 2079830770557974400 (WD?, 2 refs)",none
+2079858258356163200,none,none,none,none,none,none,none,none,none,ZTF18aapzcqx alerts=630 lc_classifier: Periodic-Other 0.51,none,none,none
+2079920032863813376,none,none,none,none,none,none,none,none,none,ZTF18aaytkdf alerts=3 ,none,none,none
+2079941095384275072,none,none,none,none,none,none,none,none,none,ZTF19aazopjo alerts=9 lc_classifier: YSO 0.25,none,none,none
+2079961058394777088,none,none,none,none,none,none,none,none,none,none,none,none,none
+2079994627858135808,none,none,none,none,none,none,none,none,none,none,none,none,none
+2079996418863970432,none,none,none,none,none,none,none,none,none,ZTF18abkimvz alerts=2 ,none,none,none
+2080023902352624000,none,none,none,none,none,none,none,none,none,none,none,none,none
+2080129494131944320,none,Gaia DR3 2080129494131944320 DSCT|GDOR|SXPHE P=,none,none,none,none,none,class DSCT|GDOR|SXPHE (0.77); vari: classification_result,none,ZTF19abeqnzg alerts=4 ,none,none,"vsx,gaia_dr3"
+2080212021919833472,none,none,none,none,none,none,none,none,none,ZTF18aaxuzhw alerts=6 ,none,none,none
+2080256071107217792,none,none,none,none,none,none,none,none,none,ZTF18aazrfxz alerts=10 ,none,none,none
+2080279096432270976,none,ZTF J195054.91+462227.9 VAR P=0.109898800000,none,ZTFJ195054.91+462227.9 RSCVN P=0.1098988,none,none,none,"class ECL (0.91); vari: classification_result,eclipsing_binary",none,ZTF18aavlzlp alerts=85 lc_classifier: CV/Nova 0.23,none,"ZTF J195054.91+462227.9 (RS*, 3 refs)","vsx,ztf_chen2020,gaia_dr3"
+2080345513807439488,none,KID 09963461 EA P=10.581772000000,none,none,none,KIC 09963461 P=10.5815718,none,none,none,ZTF18aawbxcj alerts=9 ,none,"KOI-1538 (EB*, 21 refs)","vsx,kepler_eb_kirk2016"
+2080429145409879424,none,none,none,none,none,none,"TIC 272277549 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18aayhsif alerts=8 ,none,none,tess_unvetted_target_list
+2080456873717966080,none,none,none,none,none,none,none,none,none,ZTF18aaxkree alerts=15 lc_classifier: Periodic-Other 0.36,none,none,none
+2080487316446547328,none,none,none,none,none,none,none,none,none,ZTF18aawiewx alerts=25 lc_classifier: Periodic-Other 0.43,none,none,none
+2080522840114413952,none,none,none,none,none,none,none,none,none,none,none,"Gaia DR3 2080522840114413952 (WD?, 2 refs)",none
+2080526417828081792,none,none,none,none,none,none,none,none,none,ZTF18achfylc alerts=63 lc_classifier: Periodic-Other 0.70,none,none,none
+2080536863188553216,none,none,none,none,none,none,none,none,none,ZTF18adlkkvg alerts=3 ,none,none,none
+2080543833915229824,none,none,none,none,none,none,none,none,none,ZTF18abdlwqv alerts=3 ,none,none,none
+2080554249216594944,none,ZTF J194356.38+470830.9 ACV P=5.374076000000,none,ZTFJ194356.38+470830.9 RSCVN P=5.3740760,none,none,none,none,none,ZTF18abaczlw alerts=4 ,none,"ZTF J194356.38+470830.9 (RS*, 4 refs)","vsx,ztf_chen2020"
+2080559295795073920,none,none,none,none,none,none,none,none,none,ZTF18adlklxa alerts=4 ,none,none,none
+2080578507192146560,none,none,none,none,none,none,none,none,none,ZTF18abaxozx alerts=8 ,none,none,none
+2086689764618394880,not checked,none,none,none,none,none,TESS EB TIC=351189536 Per=5.335506,not checked,not checked,ZTF18aavpvcf alerts=32 lc_classifier: Periodic-Other 0.27,not checked,"UCAC4 693-071100 (*, 1 refs)",tess_eb_kostov2025
+2103139248840561920,none,Gaia DR3 2103139248840561920 DSCT|GDOR|SXPHE P=,none,none,none,none,"TIC 158657732 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",class DSCT|GDOR|SXPHE (0.83); vari: classification_result,none,none,none,none,"vsx,tess_unvetted_target_list,gaia_dr3"
+2106002342758775424,none,none,none,none,none,none,none,none,none,none,none,none,none
+2125892400728433536,none,none,none,none,none,none,none,none,none,none,none,"Gaia DR3 2125892400728433536 (HS?, 2 refs)",none
+2126170409673869955,none,none,none,none,none,none,none,not in DR3,none,ZTF20acdmtts alerts=5 ,none,none,none
+2126249986826096000,none,none,none,none,none,none,none,none,none,ZTF18abfrwpb alerts=5 ,none,none,none
+2126303583718884736,none,none,none,none,none,none,none,none,none,ZTF19aauqwbv alerts=2 ,none,none,none
+2126403231258217728,none,none,none,none,none,none,none,none,none,ZTF18abtjxos alerts=6 ,none,none,none
+2126418246463987584,none,none,none,none,none,none,none,none,none,ZTF18abflmuo alerts=1 ,none,none,none
+2126421235761105280,none,none,none,none,none,none,none,none,none,ZTF18aapszpa alerts=17 lc_classifier: Periodic-Other 0.63,none,none,none
+2126466345799933440,none,none,none,none,none,none,none,none,none,ZTF18abcfuzr alerts=13 lc_classifier: Periodic-Other 0.54,none,none,none
+2126512392148050560,none,none,none,none,none,none,none,none,none,ZTF18aaveukd alerts=5 ,none,none,none
+2126545716795861120,none,none,none,none,none,none,none,none,none,ZTF18abcdama alerts=6 ,none,none,none
+2126613100540607360,none,none,none,none,none,none,none,none,none,ZTF18aawzqqa alerts=9 ,none,none,none
+2126714766706272256,none,none,none,none,none,none,none,none,none,ZTF18abvumhe alerts=1 ,none,none,none
+2126816196655741696,none,none,none,none,none,none,none,none,none,ZTF18adkcjrg alerts=3 ,none,none,none
+2126857501358996224,none,none,none,none,none,none,"TIC 159178992 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18abbhltm alerts=15 lc_classifier: CEP 0.22,none,none,tess_unvetted_target_list
+2126909934320187520,none,none,none,none,none,none,none,none,none,ZTF18aawigal alerts=28 lc_classifier: E 0.35,none,none,none
+2126936833694115840,none,none,none,none,none,none,none,none,none,none,none,none,none
+2126940892444693760,none,KIC 8490027 CV P=,CV P=,none,none,none,none,"class WD (0.50); vari: classification_result,short_timescale",none,ZTF18aaynnsn alerts=1 ,none,"KIC 8490027 (CV*, 8 refs)","vsx,asassn_v,gaia_dr3"
+2126965803253402368,none,none,none,none,none,none,none,none,none,ZTF19abgphwe alerts=9 ,none,none,none
+2127061834424530304,none,none,none,none,none,none,none,none,none,ZTF19aauzozu alerts=8 lc_classifier: Periodic-Other 0.17,none,none,none
+2127201407979714560,none,none,none,none,none,none,none,none,none,ZTF18abcqrnf alerts=7 ,none,none,none
+2127208864042958592,none,none,none,none,none,none,none,none,none,ZTF18aaxcylw alerts=135 lc_classifier: Periodic-Other 0.28,none,none,none
+2127225318059618304,none,none,none,none,none,none,none,none,none,ZTF18abasmcl alerts=11 lc_classifier: Periodic-Other 0.21,none,none,none
+2127266897640371456,none,none,none,none,none,none,none,none,none,ZTF18aapuzua alerts=15 lc_classifier: E 0.23,none,none,none
+2127532601499329152,none,none,none,none,none,none,none,none,none,none,none,none,none
+2127536381068840064,none,none,none,none,none,none,none,none,none,ZTF18abaypjk alerts=6 ,none,none,none
+2127566548919332608,none,none,none,none,none,none,none,none,none,none,none,"UCAC4 682-067880 (WD*, 13 refs)",none
+2127611388378857216,none,none,none,none,none,none,none,none,none,none,none,none,none
+2127655609361547904,none,none,none,none,none,none,none,none,none,ZTF18aawtiku alerts=10 ,none,none,none
+2127665711125011456,none,none,none,none,none,none,none,none,none,none,none,"Gaia DR3 2127665711125011456 (WD*, 11 refs)",none
+2127695294858564992,none,none,none,none,none,none,none,none,none,ZTF18adkawrg alerts=9 ,none,none,none
+2127741817944557312,none,KIC 9643043 E P=84.806252000000,none,none,none,none,none,none,none,ZTF24abbrcuy alerts=1 ,none,"2MASS J19163587+4620350 (EB*, 1 refs)",vsx
+2127744360565177088,none,none,none,none,none,none,none,none,none,ZTF18abhfprk alerts=7 ,none,none,none
+2127800878034451968,none,none,none,none,none,none,none,none,none,ZTF18aaxuypz alerts=5 ,none,none,none
+2127804348368092544,none,none,none,none,none,none,none,none,none,ZTF18adkbidn alerts=4 ,none,none,none
+2127891007928452992,none,none,none,none,none,none,none,none,none,ZTF18aazrdlw alerts=17 ,none,none,none
+2127979656057842432,none,Gaia DR3 2127979656055495936 E P=65.720000000000,none,none,none,none,none,not in DR3,none,ZTF18aavxxfa alerts=26 lc_classifier: Periodic-Other 0.41,none,"Gaia DR3 2127979656055495936 (EB*, 1 refs)",vsx
+2128043565169245312,none,none,none,none,none,none,none,none,none,ZTF18aavxyos alerts=8 ,none,none,none
+2128131010703171200,none,none,none,none,none,none,none,none,none,ZTF18adllaft alerts=3 ,none,none,none
+2128194095183015680,none,none,none,none,none,none,none,none,not checked,none,none,none,none
+2128255770912086400,none,none,none,none,none,none,none,none,none,ZTF19abfepmh alerts=7 ,none,none,none
+2128406266566594560,none,none,none,none,none,none,"TIC 240177697 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18abqcpov alerts=8 ,none,none,tess_unvetted_target_list
+2128437808806256768,none,none,none,none,none,none,none,none,none,ZTF18aaytqjz alerts=7 ,none,none,none
+2128525769736132096,none,none,none,none,none,none,none,none,none,ZTF18aaxlmrj alerts=26 lc_classifier: E 0.38,none,none,none
+2128571536908033280,none,none,none,none,none,none,none,none,none,ZTF18aaytlcn alerts=11 lc_classifier: Periodic-Other 0.32,none,none,none
+2128604930272150784,none,none,none,none,none,none,none,none,none,ZTF21aasshzo alerts=5 ,none,none,none
+2128711514183503488,none,ZTF J194039.37+481154.4 RS P=5.216596000000,none,ZTFJ194039.37+481154.4 RSCVN P=5.2165960,none,none,"TIC 27393743 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18abfbsli alerts=2 ,none,"ZTF J194039.37+481154.4 (RS*, 2 refs)","vsx,ztf_chen2020,tess_unvetted_target_list"
+2128714988815778816,none,none,none,none,none,none,none,none,none,ZTF18abdgtsl alerts=10 ,none,none,none
+2128721031828394240,none,Gaia DR3 2128721031828394240 E P=0.728210000000,none,none,none,none,none,"class ECL (0.92); vari: classification_result,eclipsing_binary",none,ZTF18aapujbq alerts=238 lc_classifier: RRL 0.20,none,"Gaia DR3 2128721031828394240 (EB*, 1 refs)","vsx,gaia_dr3"
+2128732168684751616,none,none,none,none,none,none,"TIC 27237555 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18abacvjq alerts=31 lc_classifier: Periodic-Other 0.16,none,none,tess_unvetted_target_list
+2128766764643495936,none,none,none,none,none,none,none,none,none,ZTF18abwmoze alerts=2 ,none,none,none
+2128833220674922624,none,none,none,none,none,none,none,none,none,ZTF18aazawak alerts=8 ,none,none,none
+2128916508681482880,none,none,none,none,none,none,none,none,none,ZTF23aagpsut alerts=5 ,none,none,none
+2128948806834234624,none,none,none,none,none,none,none,none,none,ZTF18aaymyeh alerts=27 lc_classifier: E 0.35,none,none,none
+2128967872191125632,none,none,none,none,none,none,none,none,none,ZTF18abjsmtc alerts=5 ,none,none,none
+2129036660384950656,none,none,none,none,none,none,none,none,none,ZTF18abhedsx alerts=2 ,none,none,none
+2129106307575631104,none,none,none,none,none,none,none,none,none,none,none,none,none
+2129109988367129728,none,none,none,none,none,none,none,none,none,ZTF18abdckby alerts=3 ,none,none,none
+2129248561192415104,none,none,none,none,none,none,none,none,none,ZTF18aaveteo alerts=66 lc_classifier: Periodic-Other 0.37,none,none,none
+2129286185105644288,none,none,none,none,none,none,none,none,none,ZTF18abacfht alerts=7 ,none,none,none
+2129319131795242240,none,none,none,none,none,none,none,none,none,ZTF18aazwhas alerts=11 lc_classifier: Periodic-Other 0.40,none,none,none
+2129451180568384640,none,none,none,none,none,none,none,none,none,ZTF18abjhfkv alerts=3 ,none,none,none
+2129499073746441600,none,none,none,none,none,none,none,none,none,ZTF18aapospy alerts=6 ,none,none,none
+2129625826820343680,none,none,none,none,none,none,none,none,none,ZTF18aazmdgu alerts=22 lc_classifier: Periodic-Other 0.57,none,none,none
+2129730009845519744,none,none,none,none,none,none,none,none,none,ZTF18abrnnat alerts=4 ,none,none,none
+2129741932674737792,none,none,none,none,none,none,none,none,none,ZTF18abkkdse alerts=30 lc_classifier: E 0.38,none,none,none
+2129778555857603200,none,none,none,none,none,none,none,none,none,ZTF18aawbvhz alerts=21 ,none,none,none
+2129781927409995008,none,none,none,none,none,none,none,none,none,ZTF18aawzqzx alerts=1 ,none,none,none
+2129943791837620608,none,none,none,none,none,none,none,none,none,ZTF18abjnsyz alerts=5 ,none,none,none
+2129997191167425920,none,none,none,none,none,none,none,none,none,ZTF18abcorel alerts=3 ,none,none,none
+2130037392063432704,none,Gaia DR3 2130037392063432704 E P=5.984200000000,none,none,none,none,none,"class ECL (0.70); vari: classification_result,eclipsing_binary",none,none,none,"Gaia DR3 2130037392063432704 (EB*, 1 refs)","vsx,gaia_dr3"
+2130053438062921984,none,none,none,none,none,none,none,none,none,ZTF18aapvneb alerts=21 lc_classifier: E 0.38,none,none,none
+2130065768910032896,none,none,none,none,none,none,none,none,none,ZTF18abcxdry alerts=8 ,none,none,none
+2130150160725635200,none,none,none,none,none,none,"TIC 290033170 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18acirfgd alerts=6 ,none,none,tess_unvetted_target_list
+2130400123525048192,none,none,none,none,none,none,none,none,none,ZTF18aboixcw alerts=5 ,none,none,none
+2130444177007127552,none,none,none,none,none,none,none,none,none,ZTF18abddhyk alerts=40 lc_classifier: Periodic-Other 0.33,none,none,none
+2130817083247724544,none,none,none,none,none,none,none,none,none,ZTF19abkvmee alerts=6 ,none,none,none
+2132489676654523776,none,none,none,none,none,none,none,none,none,ZTF18abeefrd alerts=5 ,none,none,none
+2132558636647089920,none,none,none,none,none,none,"TIC 298964338 on the unvetted machine-learning target list (Kostov et al. 2025 table 2, no ephemeris)",none,none,ZTF18aaoxmag alerts=28 lc_classifier: E 0.31,none,none,tess_unvetted_target_list
+2132568467831958144,none,none,none,none,none,none,none,none,none,ZTF25abfdsar alerts=1 ,none,none,none
+2132834446563546240,none,none,none,none,none,none,none,none,none,none,none,none,none
+2132876434166890368,none,none,none,none,none,none,none,none,none,ZTF18aaptbsz alerts=82 lc_classifier: Periodic-Other 0.40,none,none,none
+2132989198529961984,none,none,none,none,none,none,none,none,none,ZTF18aaxlmgf alerts=9 lc_classifier: YSO 0.31,none,none,none
+2133088914788148608,none,none,none,none,none,none,none,none,none,ZTF18adkbifv alerts=13 lc_classifier: Periodic-Other 0.60,none,none,none
+2133090456677889536,none,none,none,none,none,none,none,none,none,ZTF19aargsjf alerts=6 ,none,none,none
+2133107503406615552,none,none,none,none,none,none,none,none,none,ZTF19aawsrqp alerts=3 ,none,none,none
+2133146158112680704,none,none,none,none,none,none,none,none,none,ZTF18abrxjmo alerts=3 ,none,none,none
+2133178834222960000,none,none,none,none,none,none,none,none,none,none,none,"Gaia DR3 2133178834222960000 (WD*, 3 refs)",none
+2133199621864778752,none,none,none,none,none,none,none,none,none,ZTF18aapornm alerts=6 ,none,none,none
+2133445083539910272,none,none,none,none,none,none,none,none,none,ZTF18abcytfe alerts=16 lc_classifier: Periodic-Other 0.38,none,none,none
+2133769375046176768,none,ZTF J190831.71+511959.8 ACV P=4.488083000000,none,ZTFJ190831.71+511959.8 RSCVN P=4.4880832,none,none,none,none,none,ZTF18abayymk alerts=35 ,none,"ZTF J190831.71+511959.8 (RS*, 4 refs)","vsx,ztf_chen2020"
+2134803328296344192,none,none,none,none,none,none,none,none,none,ZTF18aavkwjs alerts=29 lc_classifier: E 0.41,none,none,none
+2153119504086844800,none,none,none,none,none,none,none,none,none,ZTF18aatzaaj alerts=6 ,none,none,none
+2154520213180438912,none,ZTF J184505.25+582139.6 DSCT P=0.061939400000,none,ZTFJ184505.25+582139.6 DSCT P=0.0619394,none,none,none,none,none,ZTF23aajfmhj alerts=1 ,none,"ZTF J184505.25+582139.6 (dS*, 4 refs)","vsx,ztf_chen2020"
+2156265138134964992,none,none,none,none,none,none,none,none,none,none,none,"Gaia DR3 2156265138134964992 (WD*, 5 refs)",none
+2157812632030320768,none,none,none,none,none,none,none,none,none,none,none,none,none
+2159485264094103424,none,none,none,none,none,none,none,none,none,none,none,"Gaia DR3 2159485264094103424 (WD?, 2 refs)",none
+2188297077246619264,none,none,none,none,none,none,none,none,none,ZTF18abszput alerts=19 lc_classifier: E 0.37,none,none,none
+2194782958901129984,none,none,none,none,none,none,none,none,none,ZTF19aaovhwb alerts=10 ,none,"TYC 4233-1669-1 (*, 0 refs)",none
+2236311994117232256,none,none,none,none,none,none,none,none,none,ZTF19aaovtjr alerts=6 ,none,none,none
+2236823507541721216,none,ZTF J201848.68+602543.5 RS P=0.812867800000,none,ZTFJ201848.68+602543.5 RSCVN P=0.8128678,none,none,none,none,none,ZTF18abcjfuy alerts=8 ,none,"ZTF J201848.68+602543.5 (RS*, 2 refs)","vsx,ztf_chen2020"
+2236891402384792704,none,none,none,none,none,none,none,none,none,none,none,none,none
+2237729573842065792,none,none,none,none,none,none,none,none,not checked,ZTF18abchkbe alerts=32 lc_classifier: DSCT 0.22,none,none,none
+2238184732998769792,none,none,none,none,none,none,none,none,none,ZTF18acmdwlb alerts=1 ,none,none,none
+2238606640522778624,none,none,none,none,none,none,none,none,none,ZTF18aarkdsb alerts=8 ,none,none,none
+2241636791490501888,none,none,none,none,none,none,none,none,none,ZTF18acdxkol alerts=3 ,none,none,none
+2243943635605220736,none,none,none,none,none,none,none,none,none,none,none,"GD 543 (WD*, 40 refs)",none
+2243957035903446528,none,Gaia DR3 2243957035903446528 DSCT|GDOR|SXPHE P=,none,none,none,none,none,class DSCT|GDOR|SXPHE (0.46); vari: classification_result,none,ZTF18abbfufk alerts=5 ,none,none,"vsx,gaia_dr3"
+2244332312966913024,none,none,none,none,none,none,none,none,none,none,none,none,none
+2245383613582597248,none,Gaia DR3 2245383613582597248 DSCT|GDOR|SXPHE P=3.097750000000,none,none,none,none,none,"class DSCT|GDOR|SXPHE (0.29); vari: classification_result,ms_oscillator",none,ZTF18absxntd alerts=5 ,none,"Gaia DR3 2245383613582597248 (Pu*, 0 refs)","vsx,gaia_dr3"
+2247697849338525184,none,ZTF J195028.79+651916.5 RS P=8.870726700000,none,ZTFJ195028.79+651916.5 RSCVN P=8.8707267,none,none,none,none,none,ZTF19acednuk alerts=4 ,none,"ZTF J195028.79+651916.5 (RS*, 2 refs)","vsx,ztf_chen2020"
+2248564127062135168,none,ZTF J194847.57+654724.3 EB P=3.963482800000,none,ZTFJ194847.57+654724.3 EW P=3.9634828,none,none,none,none,none,ZTF18abcpynj alerts=91 lc_classifier: DSCT 0.17,none,"ZTF J194847.57+654724.3 (EB*, 2 refs)","vsx,ztf_chen2020"
+2256447694151327488,none,SDSS J184037.78+642312.3 ZZA P=0.051457200000,none,none,none,none,none,none,none,ZTF18abtjibm alerts=2 ,none,"GALEX J184038.0+642313 (WD*, 35 refs)",vsx
+2257859570160548992,none,Gaia DR3 2257859570160548992 RS P=,none,none,none,none,none,class RS (0.07); vari: classification_result,none,ZTF18aawkiqt alerts=176 lc_classifier: Periodic-Other 0.36,none,"RX J1808.5+6643 (*, 1 refs)","vsx,gaia_dr3"
+4651668491786276736,none,Gaia DR3 4651668491786276736 BE|GCAS|SDOR|WR P=,none,none,none,none,none,class BE|GCAS|SDOR|WR (0.14); vari: classification_result,none,none,none,none,"vsx,gaia_dr3"
+4657390762607132928,none,none,none,none,none,none,none,none,none,none,none,none,none
+4689789625044431616,none,none,none,none,none,none,none,none,none,none,none,"L 50-73 (WD*, 32 refs)",none

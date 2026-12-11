@@ -1,23 +1,23 @@
-source_id,ra_deg,dec_deg,G_mag,period_h,bp_rp,M_G,status,note,prior_variable_catalogue_entries,catalogued_periods_d
-2127566548919332608,291.61188,46.337783,15.85,4.66124,,,known,"white dwarf rotation, TIC 62918265; Oliveira da Rosa et al. 2024, arXiv:2407.05214 (TESS, 4.6612 +/- 0.0008 h)",none,none
-2154520213180438912,281.271963,58.361011,17.672,1.48654,,,known,"delta Scuti, ZTF J184505.25+582139.6; Chen et al. 2020 ZTF periodic variables (0.0619394 d)","vsx,ztf_chen2020",VSX 0.0619394; ZTF Chen2020 0.0619394
-1439410602233858048,262.756189,62.554536,17.955,6.42797,,,known,"white dwarf + M dwarf close binary, SDSS J173101.49+623316.0; Nebot Gomez-Moran et al. 2011; SB9 3396",none,none
-2106002342758775424,287.164913,43.698046,17.028,8.51622,,,candidate,"white dwarf plus M dwarf binary candidate, KIC 7879486 = TIC 158390091 = KIS J190839.59+434152.9",none,none
-2156265138134964992,282.385216,60.206499,18.432,,,,candidate,"white dwarf in the ZZ Ceti colour range, G 18.4, G-only peak at 0.166 to 0.19 h; ZTF has 107 points, no test possible",none,none
-2125892400728433536,292.974328,43.565997,17.062,,,,refuted,"rejected: Gaia peak at 1.62 h not seen in 1,954 ZTF points",none,none
-4689789625044431616,3.461514,-71.832942,15.051,14.133,,,known,WD 0011-721 / L 50-73; Hernandez et al. 2024 (14.13 +- 0.38 h); Oliveira da Rosa et al. 2024 (14.157 +- 0.004 h); blind recovery,none,none
-2080522840114413952,296.405394,46.625119,19.347,2.58001,,,candidate,WDJ194537.31+463730.38 = KIC 9842786 = KIS J194537.30+463730.4 = PSO J296.4054+46.6251,none,none
-2132834446563546240,287.026067,49.829828,19.853,1.38962,,,candidate,KIC 11704225 = KIS J190806.28+494948.0 = PSO J287.0261+49.8298 = GCK J19080625+4949473,none,none
-2256447694151327488,280.157413,64.386619,18.9,1.35697,,,known,"SDSS J184037.78+642312.3 (the first pulsating extremely low mass white dwarf, Hermes et al. 2012); blind recovery from ZTF g and r (13 and 10 sigma, bluer amplitude); published modes include 4,698 s; ours is 4,885 s; orbital period 4.59 h is published",vsx,VSX 0.0514572
-2157812632030320768,277.731567,59.395387,18.239,9.03472,,,candidate,"WDJ183055.58+592343.17 (Gentile Fusillo 2021, white dwarf probability 0.008)",none,none
-2159485264094103424,279.000949,60.694236,19.575,3.95563,,,candidate,WDJ183600.21+604139.12,none,none
-2052977810391662592,291.345928,39.237068,19.918,53.67864,,,candidate,WDJ192523.04+391413.78 = KIS J192523.04+391413.7,none,none
-2080023902352624000,295.633249,45.990947,18.588,15.1026,0.65,9.5,candidate,,none,none
-2128721031828394240,295.182051,48.299301,19.192,9.1302,0.453,8.42,known,period confirmed in Gaia DR4 epoch photometry,"vsx,gaia_dr3",VSX 0.72821
-2079994627858135808,295.697045,45.425615,20.141,3.20527,1.327,9.93,candidate,period confirmed in Gaia DR4 epoch photometry,none,none
-2079830770557974400,295.156258,44.570186,20.433,27.09121,0.816,14.47,candidate,period confirmed in Gaia DR4 epoch photometry,none,none
-2127532601499329152,291.364196,46.016999,20.129,336.60494,0.607,13.03,refuted,rejected: Gaia G amplitude 18.8 per cent against ZTF 1.8-1.9 per cent at the same frequency (not the same signal); period near half a lunar month,none,none
-2127665711125011456,290.597465,47.162424,16.634,14.7761,-0.179,11.09,candidate,period confirmed in Gaia DR4 epoch photometry,none,none
-2126940892444693760,289.879465,44.545454,16.589,6.2209,-0.382,7.83,known,period confirmed in Gaia DR4 epoch photometry,"vsx,asassn_v,gaia_dr3",none
-2133178834222960000,290.052168,50.887193,18.293,5.09517,0.254,10.86,candidate,period confirmed in Gaia DR4 epoch photometry,none,none
-2243943635605220736,302.678218,62.424856,15.15,17.789,,,known,"GD 543; WD 2009+622; WDJ201042.88+622532.15; DA+M5 post-common-envelope binary, Morales-Rueda+ 2005; Inight+ 2021; blind recovery: r-only, redder-when-brighter modulation at the orbital period = irradiated M5 companion. GF21 photometric mass 0.18 Msun is an artefact of the companion light (HST/COS logg 7.7, Teff 25,500 K)",none,none
+source_id,ra_deg,dec_deg,G_mag,period_h,bp_rp,M_G,status,note,prior_variable_catalogue_entries,catalogued_periods_d,simbad
+2127566548919332608,291.61188,46.337783,15.85,4.66124,,,known,"white dwarf rotation, TIC 62918265; Oliveira da Rosa et al. 2024, arXiv:2407.05214 (TESS, 4.6612 +/- 0.0008 h)",none,none,"UCAC4 682-067880 (WD*, 13 refs)"
+2154520213180438912,281.271963,58.361011,17.672,1.48654,,,known,"delta Scuti, ZTF J184505.25+582139.6; Chen et al. 2020 ZTF periodic variables (0.0619394 d)","vsx,ztf_chen2020",VSX 0.0619394; ZTF Chen2020 0.0619394,"ZTF J184505.25+582139.6 (dS*, 4 refs)"
+1439410602233858048,262.756189,62.554536,17.955,6.42797,,,known,"white dwarf + M dwarf close binary, SDSS J173101.49+623316.0; Nebot Gomez-Moran et al. 2011; SB9 3396",none,none,"SDSS J173101.49+623316.0 (**, 28 refs)"
+2106002342758775424,287.164913,43.698046,17.028,8.51622,,,candidate,"white dwarf plus M dwarf binary candidate, KIC 7879486 = TIC 158390091 = KIS J190839.59+434152.9",none,none,none
+2156265138134964992,282.385216,60.206499,18.432,,,,candidate,"white dwarf in the ZZ Ceti colour range, G 18.4, G-only peak at 0.166 to 0.19 h; ZTF has 107 points, no test possible",none,none,"Gaia DR3 2156265138134964992 (WD*, 5 refs)"
+2125892400728433536,292.974328,43.565997,17.062,,,,refuted,"rejected: Gaia peak at 1.62 h not seen in 1,954 ZTF points",none,none,"Gaia DR3 2125892400728433536 (HS?, 2 refs)"
+4689789625044431616,3.461514,-71.832942,15.051,14.133,,,known,WD 0011-721 / L 50-73; Hernandez et al. 2024 (14.13 +- 0.38 h); Oliveira da Rosa et al. 2024 (14.157 +- 0.004 h); blind recovery,none,none,"L 50-73 (WD*, 32 refs)"
+2080522840114413952,296.405394,46.625119,19.347,2.58001,,,candidate,WDJ194537.31+463730.38 = KIC 9842786 = KIS J194537.30+463730.4 = PSO J296.4054+46.6251,none,none,"Gaia DR3 2080522840114413952 (WD?, 2 refs)"
+2132834446563546240,287.026067,49.829828,19.853,1.38962,,,candidate,KIC 11704225 = KIS J190806.28+494948.0 = PSO J287.0261+49.8298 = GCK J19080625+4949473,none,none,none
+2256447694151327488,280.157413,64.386619,18.9,1.35697,,,known,"SDSS J184037.78+642312.3 (the first pulsating extremely low mass white dwarf, Hermes et al. 2012); blind recovery from ZTF g and r (13 and 10 sigma, bluer amplitude); published modes include 4,698 s; ours is 4,885 s; orbital period 4.59 h is published",vsx,VSX 0.0514572,"GALEX J184038.0+642313 (WD*, 35 refs)"
+2157812632030320768,277.731567,59.395387,18.239,9.03472,,,candidate,"WDJ183055.58+592343.17 (Gentile Fusillo 2021, white dwarf probability 0.008)",none,none,none
+2159485264094103424,279.000949,60.694236,19.575,3.95563,,,candidate,WDJ183600.21+604139.12,none,none,"Gaia DR3 2159485264094103424 (WD?, 2 refs)"
+2052977810391662592,291.345928,39.237068,19.918,53.67864,,,candidate,WDJ192523.04+391413.78 = KIS J192523.04+391413.7,none,none,"Gaia DR3 2052977810391662592 (WD?, 2 refs)"
+2080023902352624000,295.633249,45.990947,18.588,15.1026,0.65,9.5,candidate,,none,none,none
+2128721031828394240,295.182051,48.299301,19.192,9.1302,0.453,8.42,known,period confirmed in Gaia DR4 epoch photometry,"vsx,gaia_dr3",VSX 0.72821,"Gaia DR3 2128721031828394240 (EB*, 1 refs)"
+2079994627858135808,295.697045,45.425615,20.141,3.20527,1.327,9.93,candidate,period confirmed in Gaia DR4 epoch photometry,none,none,none
+2079830770557974400,295.156258,44.570186,20.433,27.09121,0.816,14.47,candidate,period confirmed in Gaia DR4 epoch photometry,none,none,"Gaia DR3 2079830770557974400 (WD?, 2 refs)"
+2127532601499329152,291.364196,46.016999,20.129,336.60494,0.607,13.03,refuted,rejected: Gaia G amplitude 18.8 per cent against ZTF 1.8-1.9 per cent at the same frequency (not the same signal); period near half a lunar month,none,none,none
+2127665711125011456,290.597465,47.162424,16.634,14.7761,-0.179,11.09,candidate,"known metal-polluted white dwarf with a circumstellar gas disc (11 papers in SIMBAD, including Doyle et al. 2023 and Rogers et al. 2024); 14.78 h period seen in ZTF and Gaia DR4; whether it is already reported was not checked; our first binary reading is withdrawn",none,none,"Gaia DR3 2127665711125011456 (WD*, 11 refs)"
+2126940892444693760,289.879465,44.545454,16.589,6.2209,-0.382,7.83,known,period confirmed in Gaia DR4 epoch photometry,"vsx,asassn_v,gaia_dr3",none,"KIC 8490027 (CV*, 8 refs)"
+2133178834222960000,290.052168,50.887193,18.293,5.09517,0.254,10.86,candidate,period confirmed in Gaia DR4 epoch photometry,none,none,"Gaia DR3 2133178834222960000 (WD*, 3 refs)"
+2243943635605220736,302.678218,62.424856,15.15,17.789,,,known,"GD 543; WD 2009+622; WDJ201042.88+622532.15; DA+M5 post-common-envelope binary, Morales-Rueda+ 2005; Inight+ 2021; blind recovery: r-only, redder-when-brighter modulation at the orbital period = irradiated M5 companion. GF21 photometric mass 0.18 Msun is an artefact of the companion light (HST/COS logg 7.7, Teff 25,500 K)",none,none,"GD 543 (WD*, 40 refs)"
