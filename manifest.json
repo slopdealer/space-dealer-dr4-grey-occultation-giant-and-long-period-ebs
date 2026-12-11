@@ -20,8 +20,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 821,
-      "sha256": "25c0871d7bf1e50e619689d4fa5202847fc61b81d44ff5c4b27c78c552c0fcda"
+      "bytes": 853,
+      "sha256": "8863aefcf2abf1a420809d0757dbf1852ed60c0456a31232de8005c90b46fff6"
     },
     {
       "path": "figures/fig1_kic8633785_decade.png",
@@ -70,8 +70,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 28116,
-      "sha256": "f05622ab36e8fa4861271afb61f76d68a35e87b682b59948dfa09d790233e369"
+      "bytes": 28264,
+      "sha256": "75ccab36cc4ee3ece93b63a413fc3c7538b7eec7a314e4506ca05cb3a91af898"
     },
     {
       "path": "tables/table1_multiyear_dimming_giants.csv",
