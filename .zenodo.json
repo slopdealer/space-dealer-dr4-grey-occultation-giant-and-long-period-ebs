@@ -2,7 +2,7 @@
   "title": "Space Dealer Study AS-049: A Four-Year Grey Occultation of the Kepler-Field Giant KIC 8633785, a Two-Year Dimming of the Red Giant KIC 9962694, 105 Long-Period Eclipsing Binaries, New Magnetic Chemically Peculiar Stars, and a Prior-Art Audit of 3,013 Candidates from Combined Gaia DR4, ZTF and NEOWISE Light Curves",
   "upload_type": "publication",
   "publication_type": "report",
-  "description": "Joining Gaia DR4, ZTF and NEOWISE gives eleven-year light curves. On them the K giant KIC 8633785 fades by about 20 per cent for four years, almost equally in blue, red and infrared light, as a large opaque disk around an unseen companion would cause, and no catalogue lists it as variable. The study also reports a two-year dimming of a second giant, 105 long-period eclipsing binaries, 19 corrected periods and new magnetic chemically peculiar stars. Table 8 gives the catalogue-specific outcomes for the original 3,013 targets. A fresh search of all 3,013 against the NASA TESS Objects of Interest catalogue found zero matches. Full paper: https://slopdealer.com/research/papers/as-049/",
+  "description": "Joining Gaia DR4, ZTF and NEOWISE gives eleven-year light curves. On them the K giant KIC 8633785 fades by about 20 per cent for four years, almost equally in blue, red and infrared light, as a large opaque disk around an unseen companion would cause, and no catalogue lists it as variable. The study also reports a two-year dimming of a second giant, 105 long-period eclipsing binaries (41 confirmed by TESS), 19 corrected periods and new magnetic chemically peculiar stars. Table 8 gives the catalogue-specific outcomes for the original 3,013 targets. A fresh search of all 3,013 against the NASA TESS Objects of Interest catalogue found zero matches. Full paper: https://slopdealer.com/research/papers/as-049/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -25,6 +25,6 @@
   ],
   "license": "MIT",
   "access_right": "open",
-  "version": "1.0.0",
-  "publication_date": "2026-12-11"
+  "version": "1.1.0",
+  "publication_date": "2026-12-25"
 }

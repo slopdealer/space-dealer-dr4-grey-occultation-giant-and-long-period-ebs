@@ -3,120 +3,130 @@
   "title": "A Four-Year Grey Occultation of the Kepler-Field Giant KIC 8633785, a Two-Year Dimming of the Red Giant KIC 9962694, 105 Long-Period Eclipsing Binaries, New Magnetic Chemically Peculiar Stars, and a Prior-Art Audit of 3,013 Candidates from Combined Gaia DR4, ZTF and NEOWISE Light Curves",
   "author": "Sean Russell",
   "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia",
-  "published": "2026-12-11",
-  "version": "1.0.0",
+  "published": "2026-12-25",
+  "version": "1.1.0",
   "repository": "https://github.com/slopdealer/space-dealer-dr4-grey-occultation-giant-and-long-period-ebs",
   "paper_url": "https://slopdealer.com/research/papers/as-049/",
   "files": [
     {
       "path": ".gitattributes",
-      "bytes": 8,
-      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "bytes": 8
     },
     {
       "path": ".zenodo.json",
-      "bytes": 1663,
-      "sha256": "6e7e1c51d5bc672356205c7957d0d7bc69c3a56c2cda401a2e6b135dec9e2dcc"
+      "sha256": "538b6929efa998f0cd91f4c70e177f80cf97f852f5b3f15f158573a5e2508761",
+      "bytes": 1686
     },
     {
       "path": "CITATION.cff",
-      "bytes": 853,
-      "sha256": "8863aefcf2abf1a420809d0757dbf1852ed60c0456a31232de8005c90b46fff6"
-    },
-    {
-      "path": "figures/fig1_kic8633785_decade.png",
-      "bytes": 622701,
-      "sha256": "c99a51765ab618212292916edc7216b34bf8fa14219fabd009298e619162aa6d"
-    },
-    {
-      "path": "figures/fig2_kic9962694_decade.png",
-      "bytes": 458071,
-      "sha256": "f5bf350c2f804e5c7fe08d69b2effd282424a4cb6271595f6dff66aa2b75663f"
-    },
-    {
-      "path": "figures/fig3_long_period_ebs_tess_confirmed.png",
-      "bytes": 1094370,
-      "sha256": "7c8f450b34321b7e654d4c6354a9a92d7009977827ddf8cb9fe099cf6c6d4598"
-    },
-    {
-      "path": "figures/fig4_acv_antiphase.png",
-      "bytes": 1616342,
-      "sha256": "2af7c923f6c3b5fc91c27eedae9b67367d41cf18a706febdac7868ea381f8f2a"
-    },
-    {
-      "path": "figures/fig5_dipper_and_recovery_dip.png",
-      "bytes": 914797,
-      "sha256": "aa30523baeff7a0a996a24b9bfc8086f9405e973411166359268dcb4943a4daa"
-    },
-    {
-      "path": "figures/fig6_lmc_b_star_step.png",
-      "bytes": 142275,
-      "sha256": "d70c523782a1cf8ca453dfb66cded7b174766c75c2df3b0ac69ba1296ee65794"
-    },
-    {
-      "path": "figures/fig7_k_dwarf_eb_165d.png",
-      "bytes": 883048,
-      "sha256": "9a81e37516b0fd23d9716269363d4348d0bce1ede14b668d16bfb3200fd73119"
-    },
-    {
-      "path": "figures/fig8_period_corrections.png",
-      "bytes": 199660,
-      "sha256": "2f7922cd30237e760077a4adc29d72e21ef7bde92da3c48240aa1af8f7371c2c"
+      "sha256": "62f15d7978222092d3798fd7774c64eb538bbdf7005eeb08d0ff7214d708bc0a",
+      "bytes": 853
     },
     {
       "path": "LICENSE",
-      "bytes": 1137,
-      "sha256": "9c338479c4bfb7c9fe5cdd569fc7e3818925b00e4d4d066cb7931078d49778ae"
+      "sha256": "9c338479c4bfb7c9fe5cdd569fc7e3818925b00e4d4d066cb7931078d49778ae",
+      "bytes": 1137
     },
     {
       "path": "README.md",
-      "bytes": 28264,
-      "sha256": "75ccab36cc4ee3ece93b63a413fc3c7538b7eec7a314e4506ca05cb3a91af898"
+      "sha256": "5a50a4a4ce2e459fbed87594c093d5358cc73815a3c0d934ea6a0dd640b22b0e",
+      "bytes": 31319
+    },
+    {
+      "path": "figures/fig1_kic8633785_decade.png",
+      "sha256": "c99a51765ab618212292916edc7216b34bf8fa14219fabd009298e619162aa6d",
+      "bytes": 622701
+    },
+    {
+      "path": "figures/fig2_kic9962694_decade.png",
+      "sha256": "f5bf350c2f804e5c7fe08d69b2effd282424a4cb6271595f6dff66aa2b75663f",
+      "bytes": 458071
+    },
+    {
+      "path": "figures/fig3_long_period_ebs_tess_confirmed.png",
+      "sha256": "7c8f450b34321b7e654d4c6354a9a92d7009977827ddf8cb9fe099cf6c6d4598",
+      "bytes": 1094370
+    },
+    {
+      "path": "figures/fig4_acv_antiphase.png",
+      "sha256": "2af7c923f6c3b5fc91c27eedae9b67367d41cf18a706febdac7868ea381f8f2a",
+      "bytes": 1616342
+    },
+    {
+      "path": "figures/fig5_dipper_and_recovery_dip.png",
+      "sha256": "aa30523baeff7a0a996a24b9bfc8086f9405e973411166359268dcb4943a4daa",
+      "bytes": 914797
+    },
+    {
+      "path": "figures/fig6_lmc_b_star_step.png",
+      "sha256": "d70c523782a1cf8ca453dfb66cded7b174766c75c2df3b0ac69ba1296ee65794",
+      "bytes": 142275
+    },
+    {
+      "path": "figures/fig7_k_dwarf_eb_165d.png",
+      "sha256": "9a81e37516b0fd23d9716269363d4348d0bce1ede14b668d16bfb3200fd73119",
+      "bytes": 883048
+    },
+    {
+      "path": "figures/fig8_period_corrections.png",
+      "sha256": "2f7922cd30237e760077a4adc29d72e21ef7bde92da3c48240aa1af8f7371c2c",
+      "bytes": 199660
+    },
+    {
+      "path": "figures/fig9_tess_stacked_confirmations.png",
+      "sha256": "0896e22ec0edc02946852828704034048d1f2b4e8d87a8ca684275928a8a1f25",
+      "bytes": 1075055
     },
     {
       "path": "tables/table1_multiyear_dimming_giants.csv",
-      "bytes": 1145,
-      "sha256": "1f2cfa22a678e0d09f2233502bfe4690ba8fedcc35cd1a55d1a7058d86d43f3e"
+      "sha256": "1f2cfa22a678e0d09f2233502bfe4690ba8fedcc35cd1a55d1a7058d86d43f3e",
+      "bytes": 1145
     },
     {
       "path": "tables/table2_long_period_eclipsing_binaries.csv",
-      "bytes": 11757,
-      "sha256": "9f348dca3064202bdcbcc4a595db27ed5cb15806c8159c8c81e379057153a1de"
+      "sha256": "1f83139bf81837c0dbcaa95b607a7868636e50aa8af84d28930008e16a981c5b",
+      "bytes": 14227
     },
     {
       "path": "tables/table3_corrected_eclipsing_binary_periods.csv",
-      "bytes": 3047,
-      "sha256": "1cb8ae2328ed519a4afa626673cac07e2c80b4b8e2d87554d0a7c520fb3b06df"
+      "sha256": "1cb8ae2328ed519a4afa626673cac07e2c80b4b8e2d87554d0a7c520fb3b06df",
+      "bytes": 3047
     },
     {
       "path": "tables/table4_chemically_peculiar_and_colour_variables.csv",
-      "bytes": 6503,
-      "sha256": "98ee348d47942747a56b0c9d739bbcc9a9b85764151126b9fcaa8522ed2ecd0a"
+      "sha256": "98ee348d47942747a56b0c9d739bbcc9a9b85764151126b9fcaa8522ed2ecd0a",
+      "bytes": 6503
     },
     {
       "path": "tables/table5_periodic_below_main_sequence.csv",
-      "bytes": 4887,
-      "sha256": "b366f394f142306af369f2ce705c15988efe2cd232541adcb631c51bdcc6495d"
+      "sha256": "b366f394f142306af369f2ce705c15988efe2cd232541adcb631c51bdcc6495d",
+      "bytes": 4887
     },
     {
       "path": "tables/table6_dimming_and_dipping_events.csv",
-      "bytes": 2723,
-      "sha256": "599075a875c3385762012a9e53a781c3417ae3e7b505c3c653858268005e6162"
+      "sha256": "599075a875c3385762012a9e53a781c3417ae3e7b505c3c653858268005e6162",
+      "bytes": 2723
     },
     {
       "path": "tables/table7_prior_art_per_star.csv",
-      "bytes": 24329,
-      "sha256": "4541b2185dc277117502fca0c7975cf128926f0adb992c5e067c45186e66d671"
+      "sha256": "4541b2185dc277117502fca0c7975cf128926f0adb992c5e067c45186e66d671",
+      "bytes": 24329
     },
     {
       "path": "tables/table8_catalogue_audit_summary.csv",
-      "bytes": 761,
-      "sha256": "cad389e104d753d767d1219e97f859e698bc2c03516ff904b16127d2d11433ab"
+      "sha256": "cad389e104d753d767d1219e97f859e698bc2c03516ff904b16127d2d11433ab",
+      "bytes": 761
+    },
+    {
+      "path": "tables/table9_tess_stacked_eclipse_test.csv",
+      "sha256": "07875a55d0288a65053b091f6df5607d9e415313019910cedaad64d1f47ca908",
+      "bytes": 13591
     },
     {
       "path": "verify_as049.py",
-      "bytes": 11105,
-      "sha256": "d8ef4949e6f41a45d230a686a70a1a611d189e14b08a48eb34c9667e460596b8"
+      "sha256": "a06bc67c61b165cad244d515ea73eb1b042f3dd19ddfdce515a27e3347f965c5",
+      "bytes": 12268
     }
   ]
 }

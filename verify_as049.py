@@ -176,6 +176,22 @@ def main() -> int:
     badp = [r["source_id"] for r in t2 if not (1.0 < float(r["period_d"]) < 400.0)]
     report("PASS" if not badp else "FAIL", "table 2 periods between 1 and 400 days", f"{len(t2)} rows, {len(badp)} outside")
 
+    # 5b. table 9 agrees with table 2 and with its own rules
+    t9 = {r["source_id"]: r for r in load("table9_tess_stacked_eclipse_test")}
+    t2c = {r["source_id"]: r["tess_check"] for r in load("table2_long_period_eclipsing_binaries")}
+    bad9 = []
+    for sid, r in t9.items():
+        st = r["tess_status"]
+        if st in ("confirmed", "probable", "undecided") and not t2c.get(sid, "").startswith(st):
+            bad9.append(sid)
+        if r["tess_sigma"] and st in ("confirmed", "probable", "undecided"):
+            first = float(r["tess_sigma"]) >= 5 and float(r["other_phases_as_deep"]) <= 0.01
+            if first != (st != "undecided") or (st == "confirmed" and (float(r["tess_sigma"]) < 7.6 or int(r["tess_eclipses"]) < 2)):
+                bad9.append(sid)
+    tally = {k: sum(r["tess_status"] == k for r in t9.values()) for k in ("confirmed", "probable", "undecided", "not covered")}
+    want = {"confirmed": 30, "probable": 14, "undecided": 42, "not covered": 1}
+    report("PASS" if not bad9 and tally == want and len(t9) == 88 else "FAIL", "table 9 agrees with table 2 and with its rules", f"{tally}, {len(bad9)} inconsistent {bad9[:3]}")
+
     # 6. VSX around the two dimming giants
     for sid, ra, dec, label in (("2079858258356163200", 295.140724, 44.722616, "KIC 8633785"),):
         v = vizier_rows("B/vsx/vsx", ra, dec, 5)
