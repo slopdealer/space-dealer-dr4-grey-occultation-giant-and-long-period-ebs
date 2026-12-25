@@ -20,7 +20,7 @@
     },
     {
       "path": "CITATION.cff",
-      "sha256": "62f15d7978222092d3798fd7774c64eb538bbdf7005eeb08d0ff7214d708bc0a",
+      "sha256": "b523d7498574357523fea32969ef0c99d955f9f18f656af805217d9ab45eed63",
       "bytes": 853
     },
     {
@@ -30,8 +30,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "5a50a4a4ce2e459fbed87594c093d5358cc73815a3c0d934ea6a0dd640b22b0e",
-      "bytes": 31319
+      "sha256": "b71852476799c85fd67923917340e73c6edd5acfa6afb5a53cb4075f44c9ef89",
+      "bytes": 31376
     },
     {
       "path": "figures/fig1_kic8633785_decade.png",
