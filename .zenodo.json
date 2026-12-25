@@ -5,7 +5,7 @@
   "description": "Joining Gaia DR4, ZTF and NEOWISE gives eleven-year light curves. On them the K giant KIC 8633785 fades by about 20 per cent for four years, almost equally in blue, red and infrared light, as a large opaque disk around an unseen companion would cause, and no catalogue lists it as variable. The study also reports a two-year dimming of a second giant, 105 long-period eclipsing binaries (41 confirmed by TESS), 19 corrected periods and new magnetic chemically peculiar stars. Table 8 gives the catalogue-specific outcomes for the original 3,013 targets. A fresh search of all 3,013 against the NASA TESS Objects of Interest catalogue found zero matches. Full paper: https://slopdealer.com/research/papers/as-049/",
   "creators": [
     {
-      "name": "Russell, Sean",
+      "name": "Space Dealer",
       "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
     }
   ],

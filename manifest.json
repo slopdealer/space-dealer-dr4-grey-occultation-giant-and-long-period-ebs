@@ -1,7 +1,7 @@
 {
   "study_id": "AS-049",
   "title": "A Four-Year Grey Occultation of the Kepler-Field Giant KIC 8633785, a Two-Year Dimming of the Red Giant KIC 9962694, 105 Long-Period Eclipsing Binaries, New Magnetic Chemically Peculiar Stars, and a Prior-Art Audit of 3,013 Candidates from Combined Gaia DR4, ZTF and NEOWISE Light Curves",
-  "author": "Sean Russell",
+  "author": "Space Dealer",
   "affiliation": "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia",
   "published": "2026-12-25",
   "version": "1.1.0",
@@ -15,23 +15,23 @@
     },
     {
       "path": ".zenodo.json",
-      "sha256": "538b6929efa998f0cd91f4c70e177f80cf97f852f5b3f15f158573a5e2508761",
-      "bytes": 1686
+      "sha256": "6a20aec127a594a0913bbbe38af80438f4a48ecdf9cc9cbe306728b85181eea8",
+      "bytes": 1685
     },
     {
       "path": "CITATION.cff",
-      "sha256": "b523d7498574357523fea32969ef0c99d955f9f18f656af805217d9ab45eed63",
-      "bytes": 853
+      "sha256": "0d1a547a15a133b5fd0121568d93eac08bd35c235e9a8cf9880f0fb8cc0dfc7d",
+      "bytes": 825
     },
     {
       "path": "LICENSE",
-      "sha256": "9c338479c4bfb7c9fe5cdd569fc7e3818925b00e4d4d066cb7931078d49778ae",
-      "bytes": 1137
+      "sha256": "1426fdc4acadfecf0418937af2afd6932359d955d68cfe1c58eb43f5105b8e00",
+      "bytes": 1123
     },
     {
       "path": "README.md",
-      "sha256": "b71852476799c85fd67923917340e73c6edd5acfa6afb5a53cb4075f44c9ef89",
-      "bytes": 31376
+      "sha256": "4171180e8e2fd02770299e74f37b46b60c47bdbf0c2cf590a80f84c2163c78b5",
+      "bytes": 31362
     },
     {
       "path": "figures/fig1_kic8633785_decade.png",

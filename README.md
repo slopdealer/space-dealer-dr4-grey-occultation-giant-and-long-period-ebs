@@ -4,7 +4,7 @@ Zenodo version 1.1.0: [10.5281/zenodo.25618859](https://doi.org/10.5281/zenodo.2
 
 **A Four-Year Grey Occultation of the Kepler-Field Giant KIC 8633785, a Two-Year Dimming of the Red Giant KIC 9962694, 105 Long-Period Eclipsing Binaries, New Magnetic Chemically Peculiar Stars, and a Prior-Art Audit of 3,013 Candidates from Combined Gaia DR4, ZTF and NEOWISE Light Curves**
 
-- **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)
+- **Author:** Space Dealer (Slop Dealer Research Institute, Perth, WA, Australia)
 - **Date:** 11 December 2026
 - **Citation:** see `CITATION.cff` and the GitHub commit for this version.
 - **Verification:** `python verify_as049.py` (Python standard library only)
